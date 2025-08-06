@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Posting Key …",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "_r37j4q1GE6yUHRzhy2mCg",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/_r37j4q1GE6yUHRzhy2mCg",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/CeH2X9QcPEiMhvAFwuHpcA",
+  "Created": "2025-07-29T14:30:48.3999861Z",
+  "Updated": "2025-07-29T14:30:48.3999861Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

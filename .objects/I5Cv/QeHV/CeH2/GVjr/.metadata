@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Account or M…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GVjrj2_C4UqyBaPywRsjZg",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/GVjrj2_C4UqyBaPywRsjZg",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/CeH2X9QcPEiMhvAFwuHpcA",
+  "Created": "2025-07-29T14:33:04.0824006Z",
+  "Updated": "2025-07-29T14:33:04.0824006Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Currency Key",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "I4TL9AEH7kOsKLCqMXoepg",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/I4TL9AEH7kOsKLCqMXoepg",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/uJoJUeX2F0m0J2W2jqa0gw",
+  "Created": "2025-07-17T14:42:13.2570011Z",
+  "Updated": "2025-07-17T14:42:13.2570011Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TextField Reference Doc…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "CzQ4ubSQNUCRR1N3qSg7GA",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/CzQ4ubSQNUCRR1N3qSg7GA",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/uJoJUeX2F0m0J2W2jqa0gw",
+  "Created": "2025-07-17T14:51:17.4574634Z",
+  "Updated": "2025-07-17T14:51:17.4574634Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

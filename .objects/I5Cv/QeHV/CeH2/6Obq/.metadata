@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Item Text",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6ObqMcmZs0W7IE-MtLG82g",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/6ObqMcmZs0W7IE-MtLG82g",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/CeH2X9QcPEiMhvAFwuHpcA",
+  "Created": "2025-07-29T14:28:09.321998Z",
+  "Updated": "2025-07-29T14:28:09.321998Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
