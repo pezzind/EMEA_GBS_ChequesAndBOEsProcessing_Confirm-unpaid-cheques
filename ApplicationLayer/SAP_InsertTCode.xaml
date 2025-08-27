@@ -106,14 +106,14 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_InsertTCode" sap:VirtualizedContainerService.HintSize="1221,530.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_InsertTCode" sap:VirtualizedContainerService.HintSize="1100,659" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_InsertTCode&quot;]" />
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser  - sap window" sap:VirtualizedContainerService.HintSize="450,440" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="68fe110f-3093-41f2-8b6e-f8e71ee03610" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser  - sap window" sap:VirtualizedContainerService.HintSize="450,463" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="68fe110f-3093-41f2-8b6e-f8e71ee03610" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
@@ -125,7 +125,7 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - FB01 code" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,243" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="68fe110f-3093-41f2-8b6e-f8e71ee03610" Text="[in_sapCode + &quot;[k(enter)]&quot;]" Version="V4">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - FB01 code" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,241" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="68fe110f-3093-41f2-8b6e-f8e71ee03610" Text="[in_sapCode + &quot;[k(enter)]&quot;]" Version="V4">
               <uix:NTypeInto.Target>
                 <uix:TargetAnchorable ContentHash="lPEsKWAHvkKYqDSg46tnmg" DesignTimeRectangle="62, 51, 142, 22" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap id='tbar[0]/okcd' /&gt;" Guid="700f909f-0962-4c92-8bdb-28111c65b512" InformativeScreenshot="80e04a6b8601b7d476ec9db5eca490e3.png" Reference="jYEKNk2o1EaYSuX61S2i1g/r7ExtdzNxkmmyUNnN260_Q" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
               </uix:NTypeInto.Target>

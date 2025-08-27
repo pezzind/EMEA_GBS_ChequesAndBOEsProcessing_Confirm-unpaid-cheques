@@ -133,6 +133,13 @@
         "testCaseType": "TestCase",
         "executionTemplateInvokeIsolated": false,
         "fileName": "Tests\\TestCase_ExtractBankIdDetails.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "38fefbcb-f4be-41cb-a4f9-5305ebc506a5",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_ExtractSAPDocumentNumber.xaml"
       }
     ],
     "saveToCloud": false

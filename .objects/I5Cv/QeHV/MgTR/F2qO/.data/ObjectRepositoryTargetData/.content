@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9d0zOv2Xu0u114XxHj8N3A" Reference="jYEKNk2o1EaYSuX61S2i1g/F2qO73Vexkuo1U_cjQedXg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="22, 151, 1892, 868" DesignTimeScaleFactor="1" ElementType="Container" FullSelectorArgument="&lt;sap tooltip='Account or Matchcode for the Next Line Item' type='GuiCTextField' /&gt;" Guid="b7374099-d669-467b-89b8-1d4bbcbdb8d5" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add Customer item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="34892a8880692aedba75cd1d316b6abc.png" xmlns="">09YNgGE9MtEKVhb-Wbosf3g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

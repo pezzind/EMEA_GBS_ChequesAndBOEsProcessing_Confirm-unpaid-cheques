@@ -90,7 +90,7 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="TestCase_SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="1204,892" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="TestCase_SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="1100,1069" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ui:UiElement" Name="browser" />
     </Sequence.Variables>
@@ -128,20 +128,25 @@
         </uix:NApplicationCard.TargetApp>
       </uix:NApplicationCard>
     </Sequence>
-    <Sequence DisplayName="... When" sap:VirtualizedContainerService.HintSize="484,260" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <Sequence DisplayName="... When" sap:VirtualizedContainerService.HintSize="484,437" sap2010:WorkflowViewState.IdRef="Sequence_3">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TestCase_SAP_AddHeaderData - Invoke Workflow File (Tests\TestCase_SAP_AddHeaderData.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Tests\TestCase_SAP_AddHeaderData.xaml">
+        <ui:InvokeWorkflowFile.Arguments>
+          <scg:Dictionary x:TypeArguments="x:String, Argument" />
+        </ui:InvokeWorkflowFile.Arguments>
+      </ui:InvokeWorkflowFile>
       <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddCustomerItem - Invoke Workflow File (ApplicationLayer\SAP_AddCustomerItem.xaml)" sap:VirtualizedContainerService.HintSize="416,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddCustomerItem.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[browser]</InOutArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_amount">3666</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">1539132</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_documentType">cheque</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_pstKey">01</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_glAccount">P141ZUCA01</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_amount">1000</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">1540535</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_documentType">boe</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_pstKey">50</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_glAccount">P141ZUCB01</InArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
     </Sequence>

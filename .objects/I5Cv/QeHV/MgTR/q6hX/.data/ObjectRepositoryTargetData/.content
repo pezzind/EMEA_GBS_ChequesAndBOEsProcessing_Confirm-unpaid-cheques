@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M88voF248UuvWAZ-a6uQWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="22, 1019, 1892, 29" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;sap id='sbar' text='Net due date on 01.08.2025 is in the past' /&gt;" Guid="edbd6c2f-0840-4bbe-90a8-fa84d48793bc" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add Customer item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b77604524eda976f26ca3f9f75b34996.png" xmlns="">0uRMtuQxsI0Gmn3oFsQF1Ww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

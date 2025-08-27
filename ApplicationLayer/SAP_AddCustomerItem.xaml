@@ -62,6 +62,7 @@
       <x:String>System.Security</x:String>
       <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
       <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -122,33 +123,36 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="1204,1633" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="1100,3056" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Steps in PDD: 4.4-4.5" DisplayName="SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="484,1610" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap2010:Annotation.AnnotationText="Steps in PDD: 4.4-4.5" DisplayName="SAP_AddCustomerItem" sap:VirtualizedContainerService.HintSize="620,3033" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_AddCustomerItem&quot;]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - Add customer item" sap:VirtualizedContainerService.HintSize="450,1323" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="c834d64a-9697-4ea4-89e6-2ec4692eb731" Version="V2">
+      <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="586,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_AddCustomerItem&quot;]" />
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - Add customer item" sap:VirtualizedContainerService.HintSize="586,2746" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="c834d64a-9697-4ea4-89e6-2ec4692eb731" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,1163" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="552,2586" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="x:String" Name="messageBar" />
+              </Sequence.Variables>
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Amount" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_amount]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Amount" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="518,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_amount]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="cACckR0uTU6wjWHxedf0hw" DesignTimeRectangle="144, 247, 118, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Amount in document currency' type='GuiTextField' /&gt;" Guid="4065e50a-646c-4ca5-98c9-78a31eed0443" InformativeScreenshot="6757f9663fc05ffc4c8bcf5c894e1420.png" Reference="jYEKNk2o1EaYSuX61S2i1g/Df7Gr_OmbU6qrpt2OP5Kag" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
@@ -163,7 +167,7 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Text" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[&quot;000&quot; + in_sapCustomerCode +&quot; &quot; +  in_documentType]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Text" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="518,286" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[&quot;000&quot; + in_sapCustomerCode +&quot; &quot; +  in_documentType]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="gpn3W35MyUiLaWssZR5y-w" DesignTimeRectangle="144, 423, 356, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Item Text' type='GuiCTextField' /&gt;" Guid="a775b7a4-dfa3-479a-9446-924ca4dddba0" InformativeScreenshot="9f04b7b5fa7a33833d44225056d72d53.png" Reference="jYEKNk2o1EaYSuX61S2i1g/6ObqMcmZs0W7IE-MtLG82g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
@@ -178,7 +182,7 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - PstKy" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_pstKey]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - PstKy" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="518,286" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_pstKey]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="UuSb9yK9rUKP0iAs0eOJ7g" DesignTimeRectangle="88, 489, 20, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Posting Key for the Next Line Item' type='GuiCTextField' /&gt;" Guid="f8c3721c-9a92-493d-9fac-accf3ad7184f" InformativeScreenshot="68349509393e46cd93eaf4af6cffb09b.png" Reference="jYEKNk2o1EaYSuX61S2i1g/_r37j4q1GE6yUHRzhy2mCg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
@@ -193,11 +197,94 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into- GL Account" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,243" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_glAccount + &quot;[k(enter)]&quot;]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into- GL Account" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="518,250" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="[in_glAccount + &quot;[k(enter)]&quot;]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="4tKJxY9_10W4SsylFFvE6w" DesignTimeRectangle="165, 489, 125, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Account or Matchcode for the Next Line Item' type='GuiCTextField' /&gt;" Guid="406d3404-26d6-4ce9-98c7-bc013f58c76d" InformativeScreenshot="aeddd2f515c83d43b3b526ea4a0735e2.png" Reference="jYEKNk2o1EaYSuX61S2i1g/GVjrj2_C4UqyBaPywRsjZg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
               </uix:NTypeInto>
+              <uix:NGetText DisplayName="Get Text - guidBar" sap:VirtualizedContainerService.HintSize="518,189" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" TextString="[messageBar]" Version="V4">
+                <uix:NGetText.Target>
+                  <uix:TargetAnchorable ContentHash="M88voF248UuvWAZ-a6uQWA" DesignTimeRectangle="22, 1019, 1892, 29" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;sap id='sbar' text='Net due date on 01.08.2025 is in the past' /&gt;" Guid="edbd6c2f-0840-4bbe-90a8-fa84d48793bc" InformativeScreenshot="b77604524eda976f26ca3f9f75b34996.png" Reference="jYEKNk2o1EaYSuX61S2i1g/q6hXGYA2A0ycfW5sNgttGQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add Customer item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                </uix:NGetText.Target>
+              </uix:NGetText>
+              <If Condition="[messageBar.ToLower.Contains(&quot;net due date on&quot;) AndAlso messageBar.tolower.Contains(&quot;is in the past&quot;)]" DisplayName="If messageBar is &quot;Next due date on ... is in the past&quot;" sap:VirtualizedContainerService.HintSize="518,1227" sap2010:WorkflowViewState.IdRef="If_2">
+                <If.Then>
+                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="484,975" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:Boolean" Name="infoPopup" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'UserArea usr'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="450,250" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Text="%[k(enter)]" Version="V4">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="9d0zOv2Xu0u114XxHj8N3A" DesignTimeRectangle="22, 151, 1892, 868" DesignTimeScaleFactor="1" ElementType="Container" FullSelectorArgument="&lt;sap tooltip='Account or Matchcode for the Next Line Item' type='GuiCTextField' /&gt;" Guid="b7374099-d669-467b-89b8-1d4bbcbdb8d5" InformativeScreenshot="34892a8880692aedba75cd1d316b6abc.png" Reference="jYEKNk2o1EaYSuX61S2i1g/F2qO73Vexkuo1U_cjQedXg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add Customer item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <ui:UiElementExists DisplayName="Element Exists - Information pop-up" Exists="[infoPopup]" sap:VirtualizedContainerService.HintSize="450,139" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                      <ui:UiElementExists.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="1f21ac4e-eed4-4808-8190-7e7724e255e3" InformativeScreenshot="3f7762a1e469adbe8407dc1b88e40f70" Selector="&lt;wnd app='saplogon.exe' title='Information' aaname='Information' /&gt;">
+                          <ui:Target.TimeoutMS>
+                            <InArgument x:TypeArguments="x:Int32" />
+                          </ui:Target.TimeoutMS>
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:UiElementExists.Target>
+                    </ui:UiElementExists>
+                    <If Condition="[infoPopup]" DisplayName="If infoPopup appears" sap:VirtualizedContainerService.HintSize="450,526" sap2010:WorkflowViewState.IdRef="If_3">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,276" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Continue (Enter)'" sap:VirtualizedContainerService.HintSize="382,216" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c834d64a-9697-4ea4-89e6-2ec4692eb731" Version="V4">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable ContentHash="uVcxWMR2TEyh9BzQucYHaQ" DesignTimeRectangle="383, 113, 20, 20" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[0]/btn[0]' tooltip='Continue*' /&gt;" Guid="5ca578f4-a98e-4706-a4c8-543f06ae6e6d" InformativeScreenshot="039ce5332673765eb83c335330afc0eb.png" Reference="jYEKNk2o1EaYSuX61S2i1g/B5uXucaR4EWygjKrlbSTeQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Information' idx='*' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="Element 'Element 'Enter Unpaid Cheques A…''" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Target>
+                                  <uix:TargetAnchorable ContentHash="97VeFg90yEuyA1Vy6BuIsA" DesignTimeRectangle="22, 86, 1892, 31" DesignTimeScaleFactor="1" ElementType="Toolbar" FullSelectorArgument="&lt;sap id='titl' text='Enter Unpaid Cheques: Add G/L account item*' /&gt;" Guid="4819d622-7240-4b04-8f46-9b0c08da2a2a" InformativeScreenshot="5abccedc92728070704c61f571de2feb.png" Reference="jYEKNk2o1EaYSuX61S2i1g/T5jxXhYg_EGebAMVQKz75Q" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                                </uix:VerifyExecutionOptions.Target>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                  </Sequence>
+                </If.Then>
+                <If.Else>
+                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Sequence>
+                </If.Else>
+              </If>
             </Sequence>
           </ActivityAction>
         </uix:NApplicationCard.Body>

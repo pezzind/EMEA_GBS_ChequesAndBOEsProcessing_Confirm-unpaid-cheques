@@ -88,7 +88,7 @@
       <AssemblyReference>System.Linq.Expressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="TestCase_SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="1204,892" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="TestCase_SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="1100,892" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ui:UiElement" Name="browser" />
     </Sequence.Variables>
@@ -132,13 +132,13 @@
       <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddHeaderData - Invoke Workflow File (SAP_AddHeaderData.xaml)" sap:VirtualizedContainerService.HintSize="416,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddHeaderData.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[browser]</InOutArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">1.08.2025</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">01.08.2025</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_dcoumentType">boe</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">E123</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">E124</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_currencyKey">TND</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">1.08.2025</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_postingKey">01</InArgument>
-          <InArgument x:TypeArguments="x:String" x:Key="in_account">1539132</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">01.08.2025</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_postingKey">05</InArgument>
+          <InArgument x:TypeArguments="x:String" x:Key="in_account">1540535</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_type">i6</InArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
