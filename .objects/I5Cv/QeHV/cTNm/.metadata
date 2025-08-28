@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SAP Easy Access",
+  "Type": "Screen",
+  "Id": "cTNm3I30hE2AJ1P6SgPXpQ",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/cTNm3I30hE2AJ1P6SgPXpQ",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/QeHVk-thjEecRpxQlZdSuw",
+  "Created": "2025-07-17T14:33:24.1739977Z",
+  "Updated": "2025-07-17T14:33:24.1739977Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Post Document Header Data",
+  "Type": "Screen",
+  "Id": "4mTS3y63sUehBBfWQxtLww",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/4mTS3y63sUehBBfWQxtLww",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/QeHVk-thjEecRpxQlZdSuw",
+  "Created": "2025-08-27T12:10:28.1356547Z",
+  "Updated": "2025-08-27T12:10:28.1356547Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

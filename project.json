@@ -1,0 +1,168 @@
+{
+  "name": "ConfirmUnpaidCheques",
+  "projectId": "ff57ec87-bae8-43e6-9892-40ec82bfb4c9",
+  "description": "Performs stepts to confirm unpaid cheque in sap",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.DataService.Activities": "[25.2.0]",
+    "UiPath.Excel.Activities": "[2.24.3]",
+    "UiPath.System.Activities": "[24.10.6]",
+    "UiPath.Testing.Activities": "[24.10.3]",
+    "UiPath.UIAutomation.Activities": "[24.10.6]",
+    "UiPath.WebAPI.Activities": "[1.21.1]"
+  },
+  "webServices": [],
+  "entitiesStores": [
+    {
+      "serviceDocument": ".entities/EntitiesStore.json",
+      "tenantName": "EssilorLuxotticaEMEA_Test",
+      "namespace": "ConfirmUnpaidCheques",
+      "uniqueReference": "trDhxW8pVNhdyAJ0j/2pwRH7Fd7Rn4cFd610lG00oE0="
+    }
+  ],
+  "schemaVersion": "4.0",
+  "studioVersion": "24.10.6.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7365740e-eac3-4f23-af11-7f60c8dfac39",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\GetTransactionDataTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7dbef984-49a9-4edc-b888-d7779b9143d5",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\InitAllApplicationsTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "8a76cc7c-ee10-4b95-99d8-66a52385d4b7",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\InitAllSettingsTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "75b29bac-d4b4-49f9-af19-b2cb93707fec",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\MainTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "80290d14-9181-4c0b-ba5f-7646c4dbd994",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\ProcessTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "c5e9320a-df94-44b6-95bb-c80400aa5101",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Tests\\WorkflowTestCaseTemplate.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "09545cb7-8c45-4c3c-9d33-a729c714744e",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\TestCase_SAP_Login.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "ec3d96f6-fa56-4fb0-844f-075a1a7613f2",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_InsertTCode.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "4c3ede1d-c7a2-4f18-abba-f69413f6d070",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_AddHeaderData.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "dfd19e2d-7ae8-432d-a86c-082ce3a88238",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_AddCustomerItem.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "51951015-c72f-473b-b38b-ab14d427760f",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_AddGLAccountItem.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "b7cdd08b-e28f-4508-8f28-f171a029a0b0",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_ExtractBankIdDetails.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "38fefbcb-f4be-41cb-a4f9-5305ebc506a5",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_SAP_ExtractSAPDocumentNumber.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "283fa52c-ab69-4615-8731-8f6851d04c48",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Tests\\TestCase_TakeScreenshot.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b762a0f4-3b09-473e-bfea-4a670bebd29a",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Document Dat…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "BPqr9JV9MUiJ7ySVNXH7jQ",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/BPqr9JV9MUiJ7ySVNXH7jQ",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/uJoJUeX2F0m0J2W2jqa0gw",
+  "Created": "2025-07-17T14:37:39.1006614Z",
+  "Updated": "2025-07-17T14:37:39.1006614Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,2120 @@
+{
+  "IsCloudStoreUrl": true,
+  "StoreUrl": "https://cloud.uipath.com/essilorluxottica/EssilorLuxotticaEMEA_Test/dataservice_/entities",
+  "TenantName": "EssilorLuxotticaEMEA_Test",
+  "Entities": [
+    {
+      "Id": "0dd57de5-304c-f011-8f7d-000d3adf154e",
+      "Name": "InvoiceEntity",
+      "DisplayName": "Invoice",
+      "Description": "The invoice numbers and payment type selected",
+      "CreateTime": "2025-06-18T10:42:15.077Z",
+      "UpdateTime": "2025-06-27T09:14:38.097Z",
+      "Fields": [
+        {
+          "Id": "17d57de5-304c-f011-8f7d-000d3adf154e",
+          "Name": "InvoiceNumber",
+          "DisplayName": "Invoice Number",
+          "Description": null,
+          "CreateTime": "2025-06-18T10:42:15.15Z",
+          "UpdateTime": "2025-06-19T09:04:09.687Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c558ee5b-ec4c-f011-8f7d-000d3adf154e",
+          "Name": "InvoicePaymentType",
+          "DisplayName": "Invoice Payment Type",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:04:09.683Z",
+          "UpdateTime": "2025-06-19T09:04:09.683Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c658ee5b-ec4c-f011-8f7d-000d3adf154e",
+          "Name": "Status",
+          "DisplayName": "Status",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:04:09.7Z",
+          "UpdateTime": "2025-06-19T09:04:09.7Z",
+          "SqlType": {
+            "Name": "INT",
+            "LengthLimit": null,
+            "MaxValue": 1000000000000.0,
+            "MinValue": -1000000000000.0,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "ChoiceSetSingle",
+          "ReferenceChoiceSet": {
+            "Name": "Status"
+          },
+          "IsAttachment": false
+        },
+        {
+          "Id": "c758ee5b-ec4c-f011-8f7d-000d3adf154e",
+          "Name": "Comments",
+          "DisplayName": "Comments",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:04:09.707Z",
+          "UpdateTime": "2025-06-19T09:04:09.707Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "bbdcaf6e-f04c-f011-8f7d-000d3adf154e",
+          "Name": "DocumentNumber",
+          "DisplayName": "Document Number",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:33:19.143Z",
+          "UpdateTime": "2025-06-19T09:33:19.143Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": 300,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "Document"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b91bff09-8fde-4765-8c34-32c6c0df423b",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-18T10:42:15.09Z",
+          "UpdateTime": "2025-06-18T10:42:15.09Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "dd3c9f68-1ebf-40b6-b070-5330d002df6f",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-18T10:42:15.09Z",
+          "UpdateTime": "2025-06-18T10:42:15.09Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "5b7115d8-7cbe-4614-9bbf-7f50b6ee68e9",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-18T10:42:15.09Z",
+          "UpdateTime": "2025-06-18T10:42:15.09Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c8b37d30-f62c-4fd0-93e4-af5c6b54d939",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-18T10:42:15.09Z",
+          "UpdateTime": "2025-06-18T10:42:15.09Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7f5483ef-0331-4d80-a8e5-d1e1eaf43c8d",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-18T10:42:15.09Z",
+          "UpdateTime": "2025-06-18T10:42:15.09Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 3,
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "6c3f93f3-ef4c-f011-8f7d-000d3adf154e",
+      "Name": "Document",
+      "DisplayName": "Document",
+      "Description": "cheques or BOE",
+      "CreateTime": "2025-06-19T09:29:52.583Z",
+      "UpdateTime": "2025-06-27T09:14:38.097Z",
+      "Fields": [
+        {
+          "Id": "763f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "DocumentType",
+          "DisplayName": "Document Type",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.637Z",
+          "UpdateTime": "2025-06-19T09:29:52.637Z",
+          "SqlType": {
+            "Name": "INT",
+            "LengthLimit": null,
+            "MaxValue": 1000000000000.0,
+            "MinValue": -1000000000000.0,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "ChoiceSetSingle",
+          "ReferenceChoiceSet": {
+            "Name": "DocumentType"
+          },
+          "IsAttachment": false
+        },
+        {
+          "Id": "773f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "DocumentDate",
+          "DisplayName": "Document Date",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.643Z",
+          "UpdateTime": "2025-06-19T09:29:52.643Z",
+          "SqlType": {
+            "Name": "DATE",
+            "LengthLimit": 1000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "783f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "DueDate",
+          "DisplayName": "Due Date",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.65Z",
+          "UpdateTime": "2025-06-19T09:29:52.65Z",
+          "SqlType": {
+            "Name": "DATE",
+            "LengthLimit": 1000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "793f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "Amount",
+          "DisplayName": "Amount",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.657Z",
+          "UpdateTime": "2025-06-19T09:29:52.657Z",
+          "SqlType": {
+            "Name": "DECIMAL",
+            "LengthLimit": 1000,
+            "MaxValue": 1000000000000.0,
+            "MinValue": -1000000000000.0,
+            "DecimalPrecision": 2
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7a3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "PaymentType",
+          "DisplayName": "Payment Type",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.663Z",
+          "UpdateTime": "2025-06-19T09:29:52.663Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7b3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "CompanyCode",
+          "DisplayName": "Company Code",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.67Z",
+          "UpdateTime": "2025-06-19T09:29:52.67Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7c3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "SAPCustomerCode",
+          "DisplayName": "SAP Customer Code",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.677Z",
+          "UpdateTime": "2025-06-19T09:29:52.677Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7d3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "SAPDocNumber",
+          "DisplayName": "SAP Doc Number",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.683Z",
+          "UpdateTime": "2025-06-19T09:29:52.683Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7e3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "Currency",
+          "DisplayName": "Currency",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.69Z",
+          "UpdateTime": "2025-06-19T09:29:52.69Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7f3f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "CustomerName",
+          "DisplayName": "Customer Name",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.693Z",
+          "UpdateTime": "2025-06-19T09:29:52.693Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "803f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "ChequePathStorageBucket",
+          "DisplayName": "Cheque Path Storage Bucket",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.697Z",
+          "UpdateTime": "2025-06-19T09:29:52.697Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "813f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "BankDeliveryId",
+          "DisplayName": "Bank Delivery Id",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.703Z",
+          "UpdateTime": "2025-06-19T09:29:52.703Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "823f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "BankName",
+          "DisplayName": "Bank Name",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.71Z",
+          "UpdateTime": "2025-06-19T09:29:52.71Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "833f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "UnpaidSAPDocNumber",
+          "DisplayName": "Unpaid SAP Doc Number",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.72Z",
+          "UpdateTime": "2025-06-19T09:29:52.72Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "843f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "ExceptionReason",
+          "DisplayName": "Exception Reason",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.723Z",
+          "UpdateTime": "2025-06-19T09:29:52.723Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "853f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "Status",
+          "DisplayName": "Status",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.73Z",
+          "UpdateTime": "2025-06-19T09:29:52.73Z",
+          "SqlType": {
+            "Name": "INT",
+            "LengthLimit": null,
+            "MaxValue": 1000000000000.0,
+            "MinValue": -1000000000000.0,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "ChoiceSetSingle",
+          "ReferenceChoiceSet": {
+            "Name": "Status"
+          },
+          "IsAttachment": false
+        },
+        {
+          "Id": "863f93f3-ef4c-f011-8f7d-000d3adf154e",
+          "Name": "GBSTeamComments",
+          "DisplayName": "GBS Team Comments",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:29:52.737Z",
+          "UpdateTime": "2025-06-19T09:29:52.737Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 1000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "fc255a58-f04c-f011-8f7d-000d3adf154e",
+          "Name": "DocumentNumber",
+          "DisplayName": "Document Number",
+          "Description": "",
+          "CreateTime": "2025-06-19T09:32:41.667Z",
+          "UpdateTime": "2025-06-23T10:02:49.707Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "bfb1a6df-cf4d-f011-8f7d-000d3adf154e",
+          "Name": "LegacyCode",
+          "DisplayName": "Legacy Code",
+          "Description": "",
+          "CreateTime": "2025-06-20T12:12:46.43Z",
+          "UpdateTime": "2025-06-20T12:12:46.43Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c0b1a6df-cf4d-f011-8f7d-000d3adf154e",
+          "Name": "LocalCreditTeamComments",
+          "DisplayName": "Local Credit Team Comments",
+          "Description": "",
+          "CreateTime": "2025-06-20T12:12:46.443Z",
+          "UpdateTime": "2025-06-20T12:12:46.443Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "762580c1-3150-f011-8f7d-000d3adf154e",
+          "Name": "CreatedDate",
+          "DisplayName": "Created Date",
+          "Description": "",
+          "CreateTime": "2025-06-23T12:58:28.843Z",
+          "UpdateTime": "2025-06-23T12:58:28.843Z",
+          "SqlType": {
+            "Name": "DATE",
+            "LengthLimit": 1000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "cfbf1293-fb99-435d-bcca-019b908a9129",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-19T09:29:52.597Z",
+          "UpdateTime": "2025-06-19T09:29:52.597Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2605528a-51f6-4513-82c2-36e2a5d843c6",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-19T09:29:52.597Z",
+          "UpdateTime": "2025-06-19T09:29:52.597Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7ae0f939-f56e-4f40-8c38-6f175e2f0bf8",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-19T09:29:52.597Z",
+          "UpdateTime": "2025-06-19T09:29:52.597Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b2474a4b-a166-4752-9246-afa9c5bac949",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-19T09:29:52.597Z",
+          "UpdateTime": "2025-06-19T09:29:52.597Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "3c8d735d-fa96-40a0-8c36-d15a59843073",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-06-19T09:29:52.597Z",
+          "UpdateTime": "2025-06-19T09:29:52.597Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 21,
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "369e139c-093b-f011-a5f1-0022489e662b",
+      "Name": "LuxotticaUploadedCheques",
+      "DisplayName": "LuxotticaUploadedCheques",
+      "Description": "The Cheques for the Cheque/BOEs Processing Process.",
+      "CreateTime": "2025-05-27T14:48:11.773Z",
+      "UpdateTime": "2025-06-04T11:27:24.09Z",
+      "Fields": [
+        {
+          "Id": "409e139c-093b-f011-a5f1-0022489e662b",
+          "Name": "Status",
+          "DisplayName": "Status",
+          "Description": "",
+          "CreateTime": "2025-05-27T14:48:20.28Z",
+          "UpdateTime": "2025-05-27T14:48:20.28Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "eedd33a8-093b-f011-a5f1-0022489e662b",
+          "Name": "ItemId",
+          "DisplayName": "Item_Id",
+          "Description": "",
+          "CreateTime": "2025-05-27T14:48:32.12Z",
+          "UpdateTime": "2025-05-27T14:48:32.12Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c92c37af-093b-f011-a5f1-0022489e662b",
+          "Name": "Type",
+          "DisplayName": "Type",
+          "Description": "",
+          "CreateTime": "2025-05-27T14:48:43.873Z",
+          "UpdateTime": "2025-05-27T14:48:43.873Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "aa933fbb-093b-f011-a5f1-0022489e662b",
+          "Name": "Created",
+          "DisplayName": "Created",
+          "Description": "",
+          "CreateTime": "2025-05-27T14:49:04.07Z",
+          "UpdateTime": "2025-05-27T14:49:04.07Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7465e057-c23f-f011-a5f1-0022489e662b",
+          "Name": "FileName",
+          "DisplayName": "File Name",
+          "Description": "",
+          "CreateTime": "2025-06-02T15:00:38.903Z",
+          "UpdateTime": "2025-06-02T15:00:38.903Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "44f4b29c-3441-f011-a5f1-0022489e662b",
+          "Name": "DocumentType",
+          "DisplayName": "Document Type",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:08.167Z",
+          "UpdateTime": "2025-06-04T11:11:08.167Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "4df4b29c-3441-f011-a5f1-0022489e662b",
+          "Name": "DocumentNumber",
+          "DisplayName": "Document Number",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:16.54Z",
+          "UpdateTime": "2025-06-04T11:11:16.54Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7fdfc4a8-3441-f011-a5f1-0022489e662b",
+          "Name": "DocumentDate",
+          "DisplayName": "Document Date",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:28.4Z",
+          "UpdateTime": "2025-06-04T11:11:28.4Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "80dfc4a8-3441-f011-a5f1-0022489e662b",
+          "Name": "DueDate",
+          "DisplayName": "Due Date",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:36.54Z",
+          "UpdateTime": "2025-06-04T11:11:36.54Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "3e8b95b5-3441-f011-a5f1-0022489e662b",
+          "Name": "Amount",
+          "DisplayName": "Amount",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:49.897Z",
+          "UpdateTime": "2025-06-04T11:11:49.897Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "40bd99bb-3441-f011-a5f1-0022489e662b",
+          "Name": "Currency",
+          "DisplayName": "Currency",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:11:59.997Z",
+          "UpdateTime": "2025-06-04T11:11:59.997Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "dd8166e2-3641-f011-a5f1-0022489e662b",
+          "Name": "CompanyCode",
+          "DisplayName": "Company Code",
+          "Description": "",
+          "CreateTime": "2025-06-04T11:27:24.087Z",
+          "UpdateTime": "2025-06-04T11:27:24.087Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "a1be7249-5184-4c25-9411-513a8bd52f08",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T14:48:11.787Z",
+          "UpdateTime": "2025-05-27T14:48:11.787Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "68d8f6e1-4226-4086-a56d-63b2a43c6638",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T14:48:11.787Z",
+          "UpdateTime": "2025-05-27T14:48:11.787Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "c80c5d48-af16-45de-afcc-6a35fab9bac6",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T14:48:11.787Z",
+          "UpdateTime": "2025-05-27T14:48:11.787Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7fde4568-b686-458e-a566-710b9759e07b",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T14:48:11.787Z",
+          "UpdateTime": "2025-05-27T14:48:11.787Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "834a4085-77f3-4c58-b829-e6c7b8c0cd2b",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T14:48:11.787Z",
+          "UpdateTime": "2025-05-27T14:48:11.787Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 60,
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "153b7689-373b-f011-a5f1-0022489e662b",
+      "Name": "LuxotticaCheques",
+      "DisplayName": "LuxotticaCheques",
+      "Description": "The cheques for the Luxottica Cheques and BOEs project.",
+      "CreateTime": "2025-05-27T20:16:57.397Z",
+      "UpdateTime": "2025-06-02T14:24:11.697Z",
+      "Fields": [
+        {
+          "Id": "98aecf95-373b-f011-a5f1-0022489e662b",
+          "Name": "DocumentType",
+          "DisplayName": "Document Type",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:17:18.113Z",
+          "UpdateTime": "2025-05-27T20:18:29.887Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "99aecf95-373b-f011-a5f1-0022489e662b",
+          "Name": "DocumentNumber",
+          "DisplayName": "Document Number",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:17:27.653Z",
+          "UpdateTime": "2025-05-27T20:18:36.897Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "80be4ba6-373b-f011-a5f1-0022489e662b",
+          "Name": "Amount",
+          "DisplayName": "Amount",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:17:45.763Z",
+          "UpdateTime": "2025-05-27T20:17:45.763Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "6d06cbad-373b-f011-a5f1-0022489e662b",
+          "Name": "CustomerName",
+          "DisplayName": "Customer Name",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:17:58.35Z",
+          "UpdateTime": "2025-05-27T20:17:58.35Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "6e06cbad-373b-f011-a5f1-0022489e662b",
+          "Name": "Status",
+          "DisplayName": "Status",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:18:07.573Z",
+          "UpdateTime": "2025-05-27T20:18:07.573Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "ef79bcb8-373b-f011-a5f1-0022489e662b",
+          "Name": "Comments",
+          "DisplayName": "Comments",
+          "Description": "",
+          "CreateTime": "2025-05-27T20:18:16.703Z",
+          "UpdateTime": "2025-05-27T20:18:16.703Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "16aa3440-bd3f-f011-a5f1-0022489e662b",
+          "Name": "FileName",
+          "DisplayName": "File Name",
+          "Description": "",
+          "CreateTime": "2025-06-02T14:24:11.7Z",
+          "UpdateTime": "2025-06-02T14:24:11.7Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "4fcce2fa-0d6b-42ec-b2e0-13b2984075d0",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T20:16:57.41Z",
+          "UpdateTime": "2025-05-27T20:16:57.41Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "9fdac8df-cb1d-457a-a2d0-6e6c8beb21ae",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T20:16:57.41Z",
+          "UpdateTime": "2025-05-27T20:16:57.41Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "d1344e61-1ade-44b6-acfd-7e43901278e7",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T20:16:57.41Z",
+          "UpdateTime": "2025-05-27T20:16:57.41Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "009329aa-a977-4b5e-bcc4-abd98c11e57a",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T20:16:57.41Z",
+          "UpdateTime": "2025-05-27T20:16:57.41Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "fc478e02-c14f-4982-b3b6-f4f3c75bbfed",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2025-05-27T20:16:57.41Z",
+          "UpdateTime": "2025-05-27T20:16:57.41Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 71,
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "170b9850-d5e5-ee11-aaf0-0022489e6d10",
+      "Name": "SystemUser",
+      "DisplayName": "System Users",
+      "Description": "Contains Automation Cloud users and groups that have ever had roles assigned, or accessed Data Service",
+      "CreateTime": "2024-03-19T09:44:45.31Z",
+      "UpdateTime": "2024-03-19T09:44:45.31Z",
+      "Fields": [
+        {
+          "Id": "7ae139c6-dc42-44f6-a71d-44bcecc26530",
+          "Name": "Name",
+          "DisplayName": "Name",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 512,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "f73bcf92-8ed8-4ab7-9f58-481d97e9c36a",
+          "Name": "Type",
+          "DisplayName": "Type",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "INT",
+            "LengthLimit": null,
+            "MaxValue": 9007199254740991.0,
+            "MinValue": -9007199254740991.0,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "ChoiceSetSingle",
+          "ReferenceChoiceSet": {
+            "Name": "UserType"
+          },
+          "IsAttachment": false
+        },
+        {
+          "Id": "4b72e532-ef7c-4fc7-a75a-4cc2712d7992",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "f3d15384-10f9-4894-a5d7-74631e6c4841",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "3ea33f20-19dc-4ae1-a242-b262fccf5d26",
+          "Name": "IsActive",
+          "DisplayName": "IsActive",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "BIT",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "7d1939d4-e728-4b01-9d12-c569b79581e8",
+          "Name": "Email",
+          "DisplayName": "E-mail",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 512,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "aaa60994-9399-435b-a2d9-c9dd32e20e8c",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.363Z",
+          "UpdateTime": "2024-03-19T09:44:45.363Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 50,
+      "EntityType": "SystemEntity"
+    },
+    {
+      "Id": "1f0b9850-d5e5-ee11-aaf0-0022489e6d10",
+      "Name": "luxotticaQuestions",
+      "DisplayName": "luxotticaQuestions",
+      "Description": "",
+      "CreateTime": "2024-03-19T09:44:45.653Z",
+      "UpdateTime": "2024-03-19T09:44:46.233Z",
+      "Fields": [
+        {
+          "Id": "290b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "Soggetto",
+          "DisplayName": "Soggetto",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.027Z",
+          "UpdateTime": "2024-03-19T09:44:46.027Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2a0b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "Messaggio",
+          "DisplayName": "Messaggio",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.08Z",
+          "UpdateTime": "2024-03-19T09:44:46.08Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 4000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2b0b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "IsResolved",
+          "DisplayName": "Is_Resolved",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.13Z",
+          "UpdateTime": "2024-03-19T09:44:46.13Z",
+          "SqlType": {
+            "Name": "BIT",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2c0b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "ClosedTime",
+          "DisplayName": "ClosedTime",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.18Z",
+          "UpdateTime": "2024-03-19T09:44:46.18Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2d0b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "MotivoChiusura",
+          "DisplayName": "MotivoChiusura",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.23Z",
+          "UpdateTime": "2024-03-19T09:44:46.23Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 4000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b5c34abe-db7f-43f7-921f-273058362910",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.707Z",
+          "UpdateTime": "2024-03-19T09:44:45.707Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "1544b2e3-685a-468f-9971-357e033b0a24",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.707Z",
+          "UpdateTime": "2024-03-19T09:44:45.707Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b3d07812-e016-4646-8dad-3ec82689e0f8",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.707Z",
+          "UpdateTime": "2024-03-19T09:44:45.707Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "05ba0d0b-d8df-4a52-9c38-a7aa3c3150d9",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.707Z",
+          "UpdateTime": "2024-03-19T09:44:45.707Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "1ccf5f4d-3d79-4a21-aebf-babd0e47cd44",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:45.707Z",
+          "UpdateTime": "2024-03-19T09:44:45.707Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 2,
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "2e0b9850-d5e5-ee11-aaf0-0022489e6d10",
+      "Name": "luxotticaQuestionsAnswers",
+      "DisplayName": "luxotticaQuestions_Answers",
+      "Description": "",
+      "CreateTime": "2024-03-19T09:44:46.297Z",
+      "UpdateTime": "2024-03-19T09:44:47.097Z",
+      "Fields": [
+        {
+          "Id": "380b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "Risposta",
+          "DisplayName": "Risposta",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.667Z",
+          "UpdateTime": "2024-03-19T09:44:46.667Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 4000,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "460b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "Allegato",
+          "DisplayName": "Allegato",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:46.903Z",
+          "UpdateTime": "2024-03-19T09:44:46.903Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "EntityAttachment"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "File",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": true
+        },
+        {
+          "Id": "480b9850-d5e5-ee11-aaf0-0022489e6d10",
+          "Name": "fkid",
+          "DisplayName": "Fk_Id",
+          "Description": "",
+          "CreateTime": "2024-03-19T09:44:47.09Z",
+          "UpdateTime": "2024-03-19T09:44:47.09Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "luxotticaQuestions"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "2278c214-0ffd-4131-b7b1-05756a84ef69",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:46.35Z",
+          "UpdateTime": "2024-03-19T09:44:46.35Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "f0488c1f-2b8c-4455-b125-4262c8b4519b",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:46.35Z",
+          "UpdateTime": "2024-03-19T09:44:46.35Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "ba30332f-0721-4904-ae7f-76351ac9e188",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:46.35Z",
+          "UpdateTime": "2024-03-19T09:44:46.35Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "32ff1900-43e8-44ac-9d44-dbb8cdd814bd",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:46.35Z",
+          "UpdateTime": "2024-03-19T09:44:46.35Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "4dff1646-a805-4206-81f9-eeb8e9eef240",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2024-03-19T09:44:46.35Z",
+          "UpdateTime": "2024-03-19T09:44:46.35Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 2,
+      "EntityType": "Entity"
+    }
+  ],
+  "Namespace": "ConfirmUnpaidCheques",
+  "EntitiesJson": "{\"entities\":[{\"name\":\"InvoiceEntity\",\"displayName\":\"Invoice\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"The invoice numbers and payment type selected\",\"fields\":[{\"id\":\"17d57de5-304c-f011-8f7d-000d3adf154e\",\"name\":\"InvoiceNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Invoice Number\",\"createTime\":\"2025-06-18T10:42:15.15Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-19T09:04:09.687Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c558ee5b-ec4c-f011-8f7d-000d3adf154e\",\"name\":\"InvoicePaymentType\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Invoice Payment Type\",\"description\":\"\",\"createTime\":\"2025-06-19T09:04:09.683Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:04:09.683Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c658ee5b-ec4c-f011-8f7d-000d3adf154e\",\"name\":\"Status\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceChoiceSet\":{\"name\":\"Status\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"INT\",\"maxValue\":1000000000000.0,\"minValue\":-1000000000000.0},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Status\",\"description\":\"\",\"createTime\":\"2025-06-19T09:04:09.7Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:04:09.7Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"fieldDisplayType\":\"ChoiceSetSingle\",\"choiceSetId\":\"a5687630-ec4c-f011-8f7d-000d3adf154e\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c758ee5b-ec4c-f011-8f7d-000d3adf154e\",\"name\":\"Comments\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Comments\",\"description\":\"\",\"createTime\":\"2025-06-19T09:04:09.707Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:04:09.707Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"bbdcaf6e-f04c-f011-8f7d-000d3adf154e\",\"name\":\"DocumentNumber\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_DocumentNumber_ae3f5c86-7203-4b29-8d90-73cad7c511a3\",\"referenceEntity\":{\"name\":\"Document\",\"displayName\":\"Document\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"6c3f93f3-ef4c-f011-8f7d-000d3adf154e\"},\"referenceField\":{\"id\":\"fc255a58-f04c-f011-8f7d-000d3adf154e\",\"definition\":{\"name\":\"DocumentNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Number\",\"createTime\":\"2025-07-17T14:10:23.5618319Z\",\"updateTime\":\"2025-07-17T14:10:23.561832Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\",\"lengthLimit\":300},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Document Number\",\"description\":\"\",\"createTime\":\"2025-06-19T09:33:19.143Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:33:19.143Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b91bff09-8fde-4765-8c34-32c6c0df423b\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_296a0e02-e822-4756-9441-522a594c6331\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618353Z\",\"updateTime\":\"2025-07-17T14:10:23.5618353Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-18T10:42:15.09Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-18T10:42:15.09Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"dd3c9f68-1ebf-40b6-b070-5330d002df6f\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-18T10:42:15.09Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-18T10:42:15.09Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"5b7115d8-7cbe-4614-9bbf-7f50b6ee68e9\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_49180ba6-3618-40c3-ac82-37a52572fa80\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618359Z\",\"updateTime\":\"2025-07-17T14:10:23.5618359Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-18T10:42:15.09Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-18T10:42:15.09Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c8b37d30-f62c-4fd0-93e4-af5c6b54d939\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-18T10:42:15.09Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-18T10:42:15.09Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7f5483ef-0331-4d80-a8e5-d1e1eaf43c8d\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-18T10:42:15.09Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-18T10:42:15.09Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":3,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.03125,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"0dd57de5-304c-f011-8f7d-000d3adf154e\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"createTime\":\"2025-06-18T10:42:15.077Z\",\"updateTime\":\"2025-06-27T09:14:38.097Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\"},{\"name\":\"Document\",\"displayName\":\"Document\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"cheques or BOE\",\"fields\":[{\"id\":\"763f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"DocumentType\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceChoiceSet\":{\"name\":\"DocumentType\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"INT\",\"maxValue\":1000000000000.0,\"minValue\":-1000000000000.0},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Document Type\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.637Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.637Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"fieldDisplayType\":\"ChoiceSetSingle\",\"choiceSetId\":\"6ea46586-ef4c-f011-8f7d-000d3adf154e\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"773f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"DocumentDate\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATE\",\"lengthLimit\":1000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Date\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.643Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.643Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"783f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"DueDate\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATE\",\"lengthLimit\":1000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Due Date\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.65Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.65Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"793f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"Amount\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DECIMAL\",\"lengthLimit\":1000,\"maxValue\":1000000000000.0,\"minValue\":-1000000000000.0,\"decimalPrecision\":2},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Amount\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.657Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.657Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7a3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"PaymentType\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Payment Type\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.663Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.663Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7b3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"CompanyCode\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Company Code\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.67Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.67Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7c3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"SAPCustomerCode\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"SAP Customer Code\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.677Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.677Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7d3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"SAPDocNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"SAP Doc Number\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.683Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.683Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7e3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"Currency\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Currency\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.69Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.69Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7f3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"CustomerName\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Customer Name\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.693Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.693Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"803f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"ChequePathStorageBucket\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Cheque Path Storage Bucket\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.697Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.697Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"813f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"BankDeliveryId\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Bank Delivery Id\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.703Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.703Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"823f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"BankName\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Bank Name\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.71Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.71Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"833f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"UnpaidSAPDocNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Unpaid SAP Doc Number\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.72Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.72Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"843f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"ExceptionReason\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Exception Reason\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.723Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.723Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"853f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"Status\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceChoiceSet\":{\"name\":\"Status\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"INT\",\"maxValue\":1000000000000.0,\"minValue\":-1000000000000.0},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Status\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.73Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.73Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"fieldDisplayType\":\"ChoiceSetSingle\",\"choiceSetId\":\"a5687630-ec4c-f011-8f7d-000d3adf154e\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"863f93f3-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"GBSTeamComments\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":1000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"GBS Team Comments\",\"description\":\"\",\"createTime\":\"2025-06-19T09:29:52.737Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.737Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"fc255a58-f04c-f011-8f7d-000d3adf154e\",\"name\":\"DocumentNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Document Number\",\"description\":\"\",\"createTime\":\"2025-06-19T09:32:41.667Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-23T10:02:49.707Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"bfb1a6df-cf4d-f011-8f7d-000d3adf154e\",\"name\":\"LegacyCode\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Legacy Code\",\"description\":\"\",\"createTime\":\"2025-06-20T12:12:46.43Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-20T12:12:46.43Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c0b1a6df-cf4d-f011-8f7d-000d3adf154e\",\"name\":\"LocalCreditTeamComments\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Local Credit Team Comments\",\"description\":\"\",\"createTime\":\"2025-06-20T12:12:46.443Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-20T12:12:46.443Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"762580c1-3150-f011-8f7d-000d3adf154e\",\"name\":\"CreatedDate\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATE\",\"lengthLimit\":1000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Created Date\",\"description\":\"\",\"createTime\":\"2025-06-23T12:58:28.843Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-23T12:58:28.843Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"cfbf1293-fb99-435d-bcca-019b908a9129\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-19T09:29:52.597Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.597Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2605528a-51f6-4513-82c2-36e2a5d843c6\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-19T09:29:52.597Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.597Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7ae0f939-f56e-4f40-8c38-6f175e2f0bf8\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_84121cb4-b3c4-4841-a812-cbda3ad1494c\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618475Z\",\"updateTime\":\"2025-07-17T14:10:23.5618476Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-19T09:29:52.597Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.597Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b2474a4b-a166-4752-9246-afa9c5bac949\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_c1a3d817-344f-46f6-8299-b0cbe52870e6\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618482Z\",\"updateTime\":\"2025-07-17T14:10:23.5618482Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-19T09:29:52.597Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.597Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"3c8d735d-fa96-40a0-8c36-d15a59843073\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-06-19T09:29:52.597Z\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"updateTime\":\"2025-06-19T09:29:52.597Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":21,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.03125,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"6c3f93f3-ef4c-f011-8f7d-000d3adf154e\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"createTime\":\"2025-06-19T09:29:52.583Z\",\"updateTime\":\"2025-06-27T09:14:38.097Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\"},{\"name\":\"LuxotticaUploadedCheques\",\"displayName\":\"LuxotticaUploadedCheques\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"The Cheques for the Cheque/BOEs Processing Process.\",\"fields\":[{\"id\":\"409e139c-093b-f011-a5f1-0022489e662b\",\"name\":\"Status\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Status\",\"description\":\"\",\"createTime\":\"2025-05-27T14:48:20.28Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:20.28Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"eedd33a8-093b-f011-a5f1-0022489e662b\",\"name\":\"ItemId\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Item_Id\",\"description\":\"\",\"createTime\":\"2025-05-27T14:48:32.12Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:32.12Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c92c37af-093b-f011-a5f1-0022489e662b\",\"name\":\"Type\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Type\",\"description\":\"\",\"createTime\":\"2025-05-27T14:48:43.873Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:43.873Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"aa933fbb-093b-f011-a5f1-0022489e662b\",\"name\":\"Created\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Created\",\"description\":\"\",\"createTime\":\"2025-05-27T14:49:04.07Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:49:04.07Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7465e057-c23f-f011-a5f1-0022489e662b\",\"name\":\"FileName\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"File Name\",\"description\":\"\",\"createTime\":\"2025-06-02T15:00:38.903Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-02T15:00:38.903Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"44f4b29c-3441-f011-a5f1-0022489e662b\",\"name\":\"DocumentType\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Type\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:08.167Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:08.167Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"4df4b29c-3441-f011-a5f1-0022489e662b\",\"name\":\"DocumentNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Number\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:16.54Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:16.54Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7fdfc4a8-3441-f011-a5f1-0022489e662b\",\"name\":\"DocumentDate\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Date\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:28.4Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:28.4Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"80dfc4a8-3441-f011-a5f1-0022489e662b\",\"name\":\"DueDate\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Due Date\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:36.54Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:36.54Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"3e8b95b5-3441-f011-a5f1-0022489e662b\",\"name\":\"Amount\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Amount\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:49.897Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:49.897Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"40bd99bb-3441-f011-a5f1-0022489e662b\",\"name\":\"Currency\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Currency\",\"description\":\"\",\"createTime\":\"2025-06-04T11:11:59.997Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:11:59.997Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"dd8166e2-3641-f011-a5f1-0022489e662b\",\"name\":\"CompanyCode\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Company Code\",\"description\":\"\",\"createTime\":\"2025-06-04T11:27:24.087Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-04T11:27:24.087Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"a1be7249-5184-4c25-9411-513a8bd52f08\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T14:48:11.787Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:11.787Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"68d8f6e1-4226-4086-a56d-63b2a43c6638\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_1594f2b3-3ea8-42b3-86ac-59f68582ed8b\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.561851Z\",\"updateTime\":\"2025-07-17T14:10:23.5618511Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T14:48:11.787Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:11.787Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c80c5d48-af16-45de-afcc-6a35fab9bac6\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T14:48:11.787Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:11.787Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7fde4568-b686-458e-a566-710b9759e07b\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_da6b1249-9196-44f1-9891-ed9867b9ea0e\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618517Z\",\"updateTime\":\"2025-07-17T14:10:23.5618517Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T14:48:11.787Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:11.787Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"834a4085-77f3-4c58-b829-e6c7b8c0cd2b\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T14:48:11.787Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T14:48:11.787Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":60,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.070312,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"369e139c-093b-f011-a5f1-0022489e662b\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"createTime\":\"2025-05-27T14:48:11.773Z\",\"updateTime\":\"2025-06-04T11:27:24.09Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\"},{\"name\":\"LuxotticaCheques\",\"displayName\":\"LuxotticaCheques\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"The cheques for the Luxottica Cheques and BOEs project.\",\"fields\":[{\"id\":\"98aecf95-373b-f011-a5f1-0022489e662b\",\"name\":\"DocumentType\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Type\",\"description\":\"\",\"createTime\":\"2025-05-27T20:17:18.113Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:18:29.887Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"99aecf95-373b-f011-a5f1-0022489e662b\",\"name\":\"DocumentNumber\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Document Number\",\"description\":\"\",\"createTime\":\"2025-05-27T20:17:27.653Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:18:36.897Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"80be4ba6-373b-f011-a5f1-0022489e662b\",\"name\":\"Amount\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Amount\",\"description\":\"\",\"createTime\":\"2025-05-27T20:17:45.763Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:17:45.763Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"6d06cbad-373b-f011-a5f1-0022489e662b\",\"name\":\"CustomerName\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Customer Name\",\"description\":\"\",\"createTime\":\"2025-05-27T20:17:58.35Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:17:58.35Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"6e06cbad-373b-f011-a5f1-0022489e662b\",\"name\":\"Status\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Status\",\"description\":\"\",\"createTime\":\"2025-05-27T20:18:07.573Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:18:07.573Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"ef79bcb8-373b-f011-a5f1-0022489e662b\",\"name\":\"Comments\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Comments\",\"description\":\"\",\"createTime\":\"2025-05-27T20:18:16.703Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:18:16.703Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"16aa3440-bd3f-f011-a5f1-0022489e662b\",\"name\":\"FileName\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"File Name\",\"description\":\"\",\"createTime\":\"2025-06-02T14:24:11.7Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-06-02T14:24:11.7Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"4fcce2fa-0d6b-42ec-b2e0-13b2984075d0\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_8aed0f38-b4c8-4261-8eea-1d42ac26d098\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618538Z\",\"updateTime\":\"2025-07-17T14:10:23.5618538Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T20:16:57.41Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:16:57.41Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"9fdac8df-cb1d-457a-a2d0-6e6c8beb21ae\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_5c9f48ac-7e14-4089-90c9-7e268d011410\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618566Z\",\"updateTime\":\"2025-07-17T14:10:23.5618566Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T20:16:57.41Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:16:57.41Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"d1344e61-1ade-44b6-acfd-7e43901278e7\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T20:16:57.41Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:16:57.41Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"009329aa-a977-4b5e-bcc4-abd98c11e57a\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T20:16:57.41Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:16:57.41Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"fc478e02-c14f-4982-b3b6-f4f3c75bbfed\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2025-05-27T20:16:57.41Z\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"updateTime\":\"2025-05-27T20:16:57.41Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":71,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.0625,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"153b7689-373b-f011-a5f1-0022489e662b\",\"createdBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"createTime\":\"2025-05-27T20:16:57.397Z\",\"updateTime\":\"2025-06-02T14:24:11.697Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\"},{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"description\":\"Contains Automation Cloud users and groups that have ever had roles assigned, or accessed Data Service\",\"fields\":[{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Name\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"f73bcf92-8ed8-4ab7-9f58-481d97e9c36a\",\"name\":\"Type\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceChoiceSet\":{\"name\":\"UserType\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"INT\",\"maxValue\":9007199254740991.0,\"minValue\":-9007199254740991.0},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Type\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"fieldDisplayType\":\"ChoiceSetSingle\",\"choiceSetId\":\"100b9850-d5e5-ee11-aaf0-0022489e6d10\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"4b72e532-ef7c-4fc7-a75a-4cc2712d7992\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"f3d15384-10f9-4894-a5d7-74631e6c4841\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"3ea33f20-19dc-4ae1-a242-b262fccf5d26\",\"name\":\"IsActive\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"BIT\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"IsActive\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"7d1939d4-e728-4b01-9d12-c569b79581e8\",\"name\":\"Email\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"E-mail\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"aaa60994-9399-435b-a2d9-c9dd32e20e8c\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.363Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.363Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":50,\"storageSizeInMB\":0.070312,\"usedStorageSizeInMB\":0.015625,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"createTime\":\"2024-03-19T09:44:45.31Z\",\"updateTime\":\"2024-03-19T09:44:45.31Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\"},{\"name\":\"luxotticaQuestions\",\"displayName\":\"luxotticaQuestions\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"\",\"fields\":[{\"id\":\"290b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"Soggetto\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Soggetto\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.027Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.027Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2a0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"Messaggio\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":4000},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Messaggio\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.08Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.08Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2b0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"IsResolved\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"BIT\",\"lengthLimit\":200},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Is_Resolved\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.13Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.13Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"defaultValue\":\"false\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2c0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"ClosedTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"ClosedTime\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.18Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.18Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2d0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"MotivoChiusura\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":4000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"MotivoChiusura\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.23Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.23Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b5c34abe-db7f-43f7-921f-273058362910\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_b0ce053d-3789-4d07-9d04-87b2dce109b2\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618572Z\",\"updateTime\":\"2025-07-17T14:10:23.5618572Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.707Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.707Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"1544b2e3-685a-468f-9971-357e033b0a24\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.707Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.707Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b3d07812-e016-4646-8dad-3ec82689e0f8\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.707Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.707Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"05ba0d0b-d8df-4a52-9c38-a7aa3c3150d9\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_2a8b8c42-c1e7-43ae-bbe8-6367415af8ca\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618601Z\",\"updateTime\":\"2025-07-17T14:10:23.5618602Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.707Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.707Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"1ccf5f4d-3d79-4a21-aebf-babd0e47cd44\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:45.707Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:45.707Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":2,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.03125,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"1f0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"createTime\":\"2024-03-19T09:44:45.653Z\",\"updateTime\":\"2024-03-19T09:44:46.233Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\"},{\"name\":\"luxotticaQuestionsAnswers\",\"displayName\":\"luxotticaQuestions_Answers\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"\",\"fields\":[{\"id\":\"380b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"Risposta\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":4000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Risposta\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.667Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.667Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"460b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"Allegato\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_Allegato_2b77f120-050f-4945-9547-84c1d2722520\",\"referenceEntity\":{\"name\":\"EntityAttachment\",\"displayName\":\"EntityAttachment\",\"entityTypeId\":2,\"entityType\":\"InternalEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"390b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"c716c0f3-9cdf-4a5e-b91c-c10d12985b2b\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":4000},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618609Z\",\"updateTime\":\"2025-07-17T14:10:23.561861Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Allegato\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:46.903Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.903Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"fieldDisplayType\":\"File\",\"isAttachment\":true,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"480b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"fkid\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_fkid_51362612-d8b7-4495-a100-679246048930\",\"referenceEntity\":{\"name\":\"luxotticaQuestions\",\"displayName\":\"luxotticaQuestions\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"1f0b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"b3d07812-e016-4646-8dad-3ec82689e0f8\",\"definition\":{\"name\":\"Id\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Id\",\"createTime\":\"2025-07-17T14:10:23.5618629Z\",\"updateTime\":\"2025-07-17T14:10:23.561863Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Fk_Id\",\"description\":\"\",\"createTime\":\"2024-03-19T09:44:47.09Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:47.09Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isSystemField\":false,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"2278c214-0ffd-4131-b7b1-05756a84ef69\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:46.35Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.35Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"f0488c1f-2b8c-4455-b125-4262c8b4519b\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:46.35Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.35Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"ba30332f-0721-4904-ae7f-76351ac9e188\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_d070a181-24ea-4e19-97bf-d741c30d865a\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618637Z\",\"updateTime\":\"2025-07-17T14:10:23.5618637Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:46.35Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.35Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"32ff1900-43e8-44ac-9d44-dbb8cdd814bd\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:46.35Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.35Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"4dff1646-a805-4206-81f9-eeb8e9eef240\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_7bd64e3a-c872-4b3f-a045-de1a53235c37\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"170b9850-d5e5-ee11-aaf0-0022489e6d10\"},\"referenceField\":{\"id\":\"7ae139c6-dc42-44f6-a71d-44bcecc26530\",\"definition\":{\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2025-07-17T14:10:23.5618664Z\",\"updateTime\":\"2025-07-17T14:10:23.5618665Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2024-03-19T09:44:46.35Z\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"updateTime\":\"2024-03-19T09:44:46.35Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":2,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.03125,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"2e0b9850-d5e5-ee11-aaf0-0022489e6d10\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"createTime\":\"2024-03-19T09:44:46.297Z\",\"updateTime\":\"2024-03-19T09:44:47.097Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\"}],\"choicesets\":[{\"id\":\"a5687630-ec4c-f011-8f7d-000d3adf154e\",\"name\":\"Status\",\"displayName\":\"Status\",\"description\":\"\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"createTime\":\"2025-06-19T09:02:56.753Z\",\"updateTime\":\"2025-06-27T09:14:38.097Z\",\"updatedBy\":\"ecb94da4-01d0-4c60-afcb-97c6f59c62b5\",\"isModelReserved\":false,\"data\":[{\"DisplayName\":\"Automated  Extraction Performed\",\"Name\":\"AutomatedExtractionPerformed\",\"NumberId\":4},{\"DisplayName\":\"Automatically Posted\",\"Name\":\"AutomaticallyPosted\",\"NumberId\":8},{\"DisplayName\":\"Business Exception\",\"Name\":\"BusinessException\",\"NumberId\":3},{\"DisplayName\":\"Confirmed Unpaid\",\"Name\":\"ConfirmedUnpaid\",\"NumberId\":5},{\"DisplayName\":\"Deleted\",\"Name\":\"Deleted\",\"NumberId\":1},{\"DisplayName\":\"Delivered\",\"Name\":\"Delivered\",\"NumberId\":9},{\"DisplayName\":\"Manually Posted\",\"Name\":\"ManuallyPosted\",\"NumberId\":2},{\"DisplayName\":\"Presented to the bank\",\"Name\":\"Presentedtothebank\",\"NumberId\":7},{\"DisplayName\":\"Reversed due to unpaid\",\"Name\":\"Reversedduetounpaid\",\"NumberId\":6},{\"DisplayName\":\"System Exception\",\"Name\":\"SystemException\",\"NumberId\":11},{\"DisplayName\":\"Uploaded\",\"Name\":\"Uploaded\",\"NumberId\":0},{\"DisplayName\":\"Validated\",\"Name\":\"Validated\",\"NumberId\":10},{\"DisplayName\":\"Validation Pending\",\"Name\":\"ValidationPending\",\"NumberId\":12}]},{\"id\":\"6ea46586-ef4c-f011-8f7d-000d3adf154e\",\"name\":\"DocumentType\",\"displayName\":\"DocumentType\",\"description\":\"\",\"createdBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"createTime\":\"2025-06-19T09:26:49.413Z\",\"updateTime\":\"2025-06-19T09:26:49.873Z\",\"updatedBy\":\"e2e1dbff-084f-4072-920f-32fb627eb76d\",\"isModelReserved\":false,\"data\":[{\"DisplayName\":\"Bill Of Exchange\",\"Name\":\"BillOfExchange\",\"NumberId\":0},{\"DisplayName\":\"Cheque\",\"Name\":\"Cheque\",\"NumberId\":1}]},{\"id\":\"100b9850-d5e5-ee11-aaf0-0022489e6d10\",\"name\":\"UserType\",\"displayName\":\"User Type\",\"description\":\"Denotes the type of user record in the System User entity\",\"createdBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"createTime\":\"2024-03-19T09:44:44.787Z\",\"updateTime\":\"2024-03-19T09:44:44.787Z\",\"updatedBy\":\"e7ec221a-c936-4bd5-b1ac-6a25dfb6f3d9\",\"isModelReserved\":false,\"data\":[{\"DisplayName\":\"Application\",\"Name\":\"Application\",\"NumberId\":3},{\"DisplayName\":\"Group\",\"Name\":\"Group\",\"NumberId\":1},{\"DisplayName\":\"Robot\",\"Name\":\"Robot\",\"NumberId\":2},{\"DisplayName\":\"User\",\"Name\":\"User\",\"NumberId\":0}]}]}",
+  "SelectedEntitiesNames": [
+    "Document",
+    "InvoiceEntity",
+    "LuxotticaCheques",
+    "luxotticaQuestions",
+    "luxotticaQuestionsAnswers",
+    "LuxotticaUploadedCheques",
+    "SystemUser"
+  ]
+}

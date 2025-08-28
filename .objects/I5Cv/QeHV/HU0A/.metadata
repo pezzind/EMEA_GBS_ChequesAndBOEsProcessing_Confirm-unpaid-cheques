@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Enter Unpaid Cheques Add GL account item",
+  "Type": "Screen",
+  "Id": "HU0AYqW4OUayu8Iz5117sQ",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/HU0AYqW4OUayu8Iz5117sQ",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/QeHVk-thjEecRpxQlZdSuw",
+  "Created": "2025-07-29T15:05:38.2938309Z",
+  "Updated": "2025-07-29T15:05:38.2938309Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Post (Ctrl+S)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "8kjabu1qE0yKei6bHYLqBg",
+  "Reference": "jYEKNk2o1EaYSuX61S2i1g/8kjabu1qE0yKei6bHYLqBg",
+  "ParentRef": "jYEKNk2o1EaYSuX61S2i1g/HU0AYqW4OUayu8Iz5117sQ",
+  "Created": "2025-07-29T15:27:47.6979176Z",
+  "Updated": "2025-07-29T15:27:47.6979176Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.2.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

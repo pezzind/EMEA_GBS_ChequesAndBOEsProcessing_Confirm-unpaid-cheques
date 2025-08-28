@@ -1,0 +1,188 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="SAP_FillTheFields" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property sap2010:Annotation.AnnotationText="Dictionary structure to store configuration data of the process (settings, constants and assets)." Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+    <x:Property Name="in_documentDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_documentType" Type="InArgument(x:String)" />
+    <x:Property Name="in_companyCode" Type="InArgument(x:String)" />
+    <x:Property Name="in_postingDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_account" Type="InArgument(x:String)" />
+    <x:Property Name="in_amount" Type="InArgument(x:String)" />
+    <x:Property Name="in_dtMappingFile" Type="InArgument(sd:DataTable)" />
+    <x:Property sap2010:Annotation.AnnotationText="Transaction item to be processed." Name="in_TransactionItem" Type="InArgument(ui:QueueItem)" />
+    <x:Property Name="in_valueDate" Type="InArgument(x:String)" />
+    <x:Property Name="io_sapWindow" Type="InOutArgument(ui:Window)" />
+  </x:Members>
+  <this:SAP_FillTheFields.in_documentDate>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_documentDate>
+  <this:SAP_FillTheFields.in_documentType>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_documentType>
+  <this:SAP_FillTheFields.in_companyCode>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_companyCode>
+  <this:SAP_FillTheFields.in_postingDate>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_postingDate>
+  <this:SAP_FillTheFields.in_account>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_account>
+  <this:SAP_FillTheFields.in_amount>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_amount>
+  <this:SAP_FillTheFields.in_valueDate>
+    <InArgument x:TypeArguments="x:String" />
+  </this:SAP_FillTheFields.in_valueDate>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>SAP_FillTheFields_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="SAP_FillTheFields" sap:VirtualizedContainerService.HintSize="1100,1249" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="glAccount" />
+      <Variable x:TypeArguments="x:String" Name="sapDocNumber" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_FillTheFields&quot;]" />
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddHeaderData - Invoke Workflow File (ApplicationLayer\SAP_AddHeaderData.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddHeaderData.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">[in_documentDate]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_dcoumentType">[in_documentType]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">[in_companyCode]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_currencyKey">[in_Config("SAP_CurrencyFB01").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">[in_postingDate]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_postingKey">[in_Config("SAP_PstKyHeaderDataFB01").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_account">[in_account]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_type">[in_Config("SAP_TypeFB01").ToString]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ExtractBankIdDetails - Invoke Workflow File (ServiceLayer\ExtractBankIdDetails.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="ServiceLayer\ExtractBankIdDetails.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="ui:QueueItem" x:Key="in_TransactionItem">[in_TransactionItem]</InArgument>
+        <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+        <OutArgument x:TypeArguments="x:String" x:Key="out_glAccount">[glAccount]</OutArgument>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtMappingFile">[in_dtMappingFile]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddCustomerItem - Invoke Workflow File (ApplicationLayer\SAP_AddCustomerItem.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddCustomerItem.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_amount]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_account]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_documentType]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_pstKey">[in_Config("SAP_PstKyCustomerItemFB01").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_glAccount">[glAccount]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddGLAccountItem - Invoke Workflow File (ApplicationLayer\SAP_AddGLAccountItem.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddGLAccountItem.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_amount]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_documentType]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_account]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_valueDate">[in_valueDate]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_ExtractSAPDocumentNumber - Invoke Workflow File (ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
+        <OutArgument x:TypeArguments="x:String" x:Key="out_sapDocNumber">[sapDocNumber]</OutArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_UpdateOutputDashboard - Invoke Workflow File (ServiceLayer\SAP_UpdateOutputDashboard.xaml)" sap:VirtualizedContainerService.HintSize="416,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="ServiceLayer\SAP_UpdateOutputDashboard.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_sapDocNumber">[sapDocNumber]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_account">[in_account]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+  </Sequence>
+</Activity>
