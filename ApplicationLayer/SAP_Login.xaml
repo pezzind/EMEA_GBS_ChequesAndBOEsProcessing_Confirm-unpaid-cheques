@@ -5,6 +5,7 @@
     <x:Property Name="in_clientNumber" Type="InArgument(x:String)" />
     <x:Property Name="in_sapLoginWindow" Type="InArgument(ui:Window)" />
     <x:Property Name="in_sapLanguage" Type="InArgument(x:String)" />
+    <x:Property Name="in_timeout" Type="InArgument(x:Int32)" />
   </x:Members>
   <this:SAP_Login.in_orchFolder>
     <InArgument x:TypeArguments="x:String" />
@@ -18,6 +19,9 @@
   <this:SAP_Login.in_sapLanguage>
     <InArgument x:TypeArguments="x:String" />
   </this:SAP_Login.in_sapLanguage>
+  <this:SAP_Login.in_timeout>
+    <InArgument x:TypeArguments="x:Int32" />
+  </this:SAP_Login.in_timeout>
   <VisualBasic.Settings>
     <x:Null />
   </VisualBasic.Settings>
@@ -62,6 +66,7 @@
       <x:String>UiPath.Core.Activities.SAP</x:String>
       <x:String>System.ComponentModel</x:String>
       <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Numerics</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -118,9 +123,10 @@
       <AssemblyReference>PresentationFramework</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1276,1918" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1214,1918" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -138,7 +144,7 @@
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="1162,173" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;Start SAP_Login&quot;]" />
       <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="[in_credAssetName]" CacheStrategy="None" DisplayName="Get Credential - username and password" FolderPath="[in_orchFolder]" sap:VirtualizedContainerService.HintSize="1162,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[password]" Username="[username]" />
-      <ucas:Login Password="{x:Null}" Window="{x:Null}" Client="[in_clientNumber]" DisplayName="SAP Login - main page" sap:VirtualizedContainerService.HintSize="1162,377" sap2010:WorkflowViewState.IdRef="Login_1" IsSecure="True" Language="[in_sapLanguage]" MultiLogonOptionToChoose="Single" SecurePassword="[password]" Timeout="5000" Username="[username]">
+      <ucas:Login Password="{x:Null}" Window="{x:Null}" Client="[in_clientNumber]" DisplayName="SAP Login - main page" sap:VirtualizedContainerService.HintSize="1162,377" sap2010:WorkflowViewState.IdRef="Login_1" IsSecure="True" Language="[in_sapLanguage]" MultiLogonOptionToChoose="Single" SecurePassword="[password]" Timeout="[in_timeout]" Username="[username]">
         <ucas:Login.Target>
           <ui:Target ClippingRegion="{x:Null}" Selector="{x:Null}" Element="[in_sapLoginWindow]" Id="db01b602-931d-46b0-8220-42fa9ace47e2">
             <ui:Target.TimeoutMS>
@@ -202,7 +208,7 @@
         </PickBranch>
         <PickBranch DisplayName="PickBranch - Successfully logged into SAP" sap:VirtualizedContainerService.HintSize="424,1017" sap2010:WorkflowViewState.IdRef="PickBranch_3">
           <PickBranch.Trigger>
-            <ui:UiElementExists Exists="{x:Null}" DisplayName="Element Exists" sap:VirtualizedContainerService.HintSize="334,87" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+            <ui:UiElementExists Exists="{x:Null}" DisplayName="Element Exists - login bar" sap:VirtualizedContainerService.HintSize="334,87" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
               <ui:UiElementExists.Target>
                 <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3d95aa78-ee65-4daa-a6f1-27444986f8de" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP*Access*' /&gt;&lt;sap id='tbar[1]' /&gt;">
                   <ui:Target.TimeoutMS>

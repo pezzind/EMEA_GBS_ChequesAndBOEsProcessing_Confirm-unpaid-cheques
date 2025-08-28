@@ -96,7 +96,7 @@
       <AssemblyReference>DataService.ConfirmUnpaidCheques</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="GetDocumentsRecord" sap:VirtualizedContainerService.HintSize="1221,530.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="GetDocumentsRecord" sap:VirtualizedContainerService.HintSize="1231,600.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="s:Guid" Name="dataServiceId" />
     </Sequence.Variables>
@@ -114,6 +114,6 @@
         <InArgument x:TypeArguments="s:Guid">[Guid.Parse(in_TransactionItem.reference)]</InArgument>
       </Assign.Value>
     </Assign>
-    <uda:GetEntityRecordById x:TypeArguments="c:Document" ContinueOnError="False" DisplayName="Get Entity Record By Id" EntityId="6c3f93f3-ef4c-f011-8f7d-000d3adf154e" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="434,163" sap2010:WorkflowViewState.IdRef="GetEntityRecordById`1_1" OutputEntity="[in_documentsRecord]" RecordId="[dataServiceId]" TimeoutInMs="30000" />
+    <uda:GetEntityRecordById x:TypeArguments="c:Document" ContinueOnError="False" DisplayName="Get Entity Record By Id - document" EntityId="6c3f93f3-ef4c-f011-8f7d-000d3adf154e" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="434,163" sap2010:WorkflowViewState.IdRef="GetEntityRecordById`1_1" OutputEntity="[in_documentsRecord]" RecordId="[dataServiceId]" TimeoutInMs="30000" />
   </Sequence>
 </Activity>
