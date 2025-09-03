@@ -3,9 +3,8 @@
     <x:Property Name="in_orchFolder" Type="InArgument(x:String)" />
     <x:Property Name="in_credAssetName" Type="InArgument(x:String)" />
     <x:Property Name="in_clientNumber" Type="InArgument(x:String)" />
-    <x:Property Name="in_sapLoginWindow" Type="InArgument(ui:Window)" />
     <x:Property Name="in_sapLanguage" Type="InArgument(x:String)" />
-    <x:Property Name="in_timeout" Type="InArgument(x:Int32)" />
+    <x:Property Name="io_sapLoginWindow" Type="InOutArgument(ui:Window)" />
   </x:Members>
   <this:SAP_Login.in_orchFolder>
     <InArgument x:TypeArguments="x:String" />
@@ -19,9 +18,6 @@
   <this:SAP_Login.in_sapLanguage>
     <InArgument x:TypeArguments="x:String" />
   </this:SAP_Login.in_sapLanguage>
-  <this:SAP_Login.in_timeout>
-    <InArgument x:TypeArguments="x:Int32" />
-  </this:SAP_Login.in_timeout>
   <VisualBasic.Settings>
     <x:Null />
   </VisualBasic.Settings>
@@ -124,15 +120,17 @@
       <AssemblyReference>WindowsBase</AssemblyReference>
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1214,1918" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1196,1764" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1196,1895" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="1196,1741" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <Sequence.Variables>
         <Variable x:TypeArguments="x:String" Name="username" />
         <Variable x:TypeArguments="ss:SecureString" Name="password" />
@@ -144,9 +142,9 @@
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="1162,173" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;Start SAP_Login&quot;]" />
       <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="[in_credAssetName]" CacheStrategy="None" DisplayName="Get Credential - username and password" FolderPath="[in_orchFolder]" sap:VirtualizedContainerService.HintSize="1162,175" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[password]" Username="[username]" />
-      <ucas:Login Password="{x:Null}" Window="{x:Null}" Client="[in_clientNumber]" DisplayName="SAP Login - main page" sap:VirtualizedContainerService.HintSize="1162,377" sap2010:WorkflowViewState.IdRef="Login_1" IsSecure="True" Language="[in_sapLanguage]" MultiLogonOptionToChoose="Single" SecurePassword="[password]" Timeout="[in_timeout]" Username="[username]">
+      <ucas:Login Password="{x:Null}" Window="{x:Null}" Client="[in_clientNumber]" DisplayName="SAP Login - main page" sap:VirtualizedContainerService.HintSize="1162,377" sap2010:WorkflowViewState.IdRef="Login_1" IsSecure="True" Language="[in_sapLanguage]" MultiLogonOptionToChoose="Single" SecurePassword="[password]" Timeout="5000" Username="[username]">
         <ucas:Login.Target>
-          <ui:Target ClippingRegion="{x:Null}" Selector="{x:Null}" Element="[in_sapLoginWindow]" Id="db01b602-931d-46b0-8220-42fa9ace47e2">
+          <ui:Target ClippingRegion="{x:Null}" Selector="{x:Null}" Element="[io_sapLoginWindow]" Id="db01b602-931d-46b0-8220-42fa9ace47e2">
             <ui:Target.TimeoutMS>
               <InArgument x:TypeArguments="x:Int32" />
             </ui:Target.TimeoutMS>
@@ -156,8 +154,8 @@
           </ui:Target>
         </ucas:Login.Target>
       </ucas:Login>
-      <Pick DisplayName="Pick - Check Login" sap:VirtualizedContainerService.HintSize="1162,1087" sap2010:WorkflowViewState.IdRef="Pick_1">
-        <PickBranch DisplayName="PickBranch - Copyright" sap:VirtualizedContainerService.HintSize="644,1017" sap2010:WorkflowViewState.IdRef="PickBranch_1">
+      <Pick DisplayName="Pick - Check Login" sap:VirtualizedContainerService.HintSize="1162,933" sap2010:WorkflowViewState.IdRef="Pick_1">
+        <PickBranch DisplayName="PickBranch - Copyright" sap:VirtualizedContainerService.HintSize="644,863" sap2010:WorkflowViewState.IdRef="PickBranch_1">
           <PickBranch.Trigger>
             <uix:NCheckState DisplayName="Check App State 'Copyright'" sap:VirtualizedContainerService.HintSize="554,247" sap2010:WorkflowViewState.IdRef="NCheckState_2" Version="V4">
               <uix:NCheckState.Target>
@@ -171,7 +169,7 @@
               </uix:NCheckState.Target>
             </uix:NCheckState>
           </PickBranch.Trigger>
-          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Copyright pop-up" sap:VirtualizedContainerService.HintSize="450,571" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="2b2fc419-f1ab-4d97-b147-3c1b64db7da8" Version="V2">
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Copyright pop-up" sap:VirtualizedContainerService.HintSize="450,417" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_sapLoginWindow]" OpenMode="Never" OutUiElement="[io_sapLoginWindow]" ScopeGuid="2b2fc419-f1ab-4d97-b147-3c1b64db7da8" Version="V2">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>
@@ -206,7 +204,7 @@
             </uix:NApplicationCard.TargetApp>
           </uix:NApplicationCard>
         </PickBranch>
-        <PickBranch DisplayName="PickBranch - Successfully logged into SAP" sap:VirtualizedContainerService.HintSize="424,1017" sap2010:WorkflowViewState.IdRef="PickBranch_3">
+        <PickBranch DisplayName="PickBranch - Successfully logged into SAP" sap:VirtualizedContainerService.HintSize="424,863" sap2010:WorkflowViewState.IdRef="PickBranch_3">
           <PickBranch.Trigger>
             <ui:UiElementExists Exists="{x:Null}" DisplayName="Element Exists - login bar" sap:VirtualizedContainerService.HintSize="334,87" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
               <ui:UiElementExists.Target>

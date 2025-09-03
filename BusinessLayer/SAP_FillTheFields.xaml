@@ -135,13 +135,13 @@
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddHeaderData - Invoke Workflow File (ApplicationLayer\SAP_AddHeaderData.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddHeaderData.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">[in_documentDate]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_dcoumentType">[in_documentType]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">[in_companyCode]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">[in_TransactionItem.SpecificContent("documentDate").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_dcoumentType">[in_TransactionItem.SpecificContent("documentType").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">[in_TransactionItem.SpecificContent("companyCode").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_currencyKey">[in_Config("SAP_CurrencyFB01").ToString]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">[in_postingDate]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">[in_TransactionItem.SpecificContent("postingDate").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_postingKey">[in_Config("SAP_PstKyHeaderDataFB01").ToString]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_account">[in_account]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_account">[in_TransactionItem.SpecificContent("amount").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_type">[in_Config("SAP_TypeFB01").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
@@ -156,9 +156,9 @@
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddCustomerItem - Invoke Workflow File (ApplicationLayer\SAP_AddCustomerItem.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddCustomerItem.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_amount]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_account]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_documentType]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_TransactionItem.SpecificContent("amount").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_TransactionItem.SpecificContent("sapCustomerCode").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_TransactionItem.SpecificContent("documentType").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_pstKey">[in_Config("SAP_PstKyCustomerItemFB01").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_glAccount">[glAccount]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
@@ -166,10 +166,10 @@
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddGLAccountItem - Invoke Workflow File (ApplicationLayer\SAP_AddGLAccountItem.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddGLAccountItem.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_amount]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_documentType]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_account]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_valueDate">[in_valueDate]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_TransactionItem.SpecificContent("amount").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_TransactionItem.SpecificContent("documentType").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_TransactionItem.SpecificContent("sapCustomerCode").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_valueDate">[in_TransactionItem.SpecificContent("dueDate").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_ExtractSAPDocumentNumber - Invoke Workflow File (ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml">
