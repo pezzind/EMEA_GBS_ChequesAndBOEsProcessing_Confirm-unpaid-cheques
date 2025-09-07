@@ -103,7 +103,7 @@
       <AssemblyReference>System.Linq.Queryable</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="ExtractBankIdDetails" sap:VirtualizedContainerService.HintSize="1214,983" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="ExtractBankIdDetails" sap:VirtualizedContainerService.HintSize="1295,985" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataRow" Name="foundRow" />
     </Sequence.Variables>
@@ -113,13 +113,13 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log Message - Start " sap:VirtualizedContainerService.HintSize="502,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start ExtractBankIdDetails&quot;]" />
-    <Assign DisplayName="Assign - foundRow" sap:VirtualizedContainerService.HintSize="502,115" sap2010:WorkflowViewState.IdRef="Assign_9">
+    <Assign DisplayName="Assign - foundRow" sap:VirtualizedContainerService.HintSize="502,117" sap2010:WorkflowViewState.IdRef="Assign_9">
       <Assign.To>
         <OutArgument x:TypeArguments="sd:DataRow">[foundRow]</OutArgument>
       </Assign.To>
       <Assign.Value>
         <InArgument x:TypeArguments="sd:DataRow" xml:space="preserve">[in_dtMappingFile.AsEnumerable.
-Where(Function(r) r("Bank Name").ToString.Trim.ToLowerInvariant =in_TransactionItem.SpecificContent("bankId").ToString.Trim.ToLowerInvariant AndAlso
+Where(Function(r) r("Bank Name").ToString.Trim.ToLowerInvariant =in_TransactionItem.SpecificContent("bankName").ToString.Trim.ToLowerInvariant AndAlso
 								r("Company Code").tostring.trim.ToLowerInvariant=in_TransactionItem.SpecificContent("companyCode").ToString.Trim.ToLowerInvariant AndAlso	
 								r("Document Type").ToString.trim.ToLowerInvariant = in_TransactionItem.SpecificContent("documentType").ToString.Trim.ToLowerInvariant).FirstOrDefault]</InArgument>
       </Assign.Value>
