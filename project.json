@@ -23,7 +23,7 @@
   ],
   "schemaVersion": "4.0",
   "studioVersion": "24.10.6.0",
-  "projectVersion": "1.0.3",
+  "projectVersion": "1.0.10",
   "runtimeOptions": {
     "autoDispose": false,
     "netFrameworkLazyLoading": false,
@@ -149,6 +149,12 @@
         "testCaseType": "TestCase",
         "executionTemplateInvokeIsolated": false,
         "fileName": "Tests\\TestCase_TakeScreenshot.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6326968a-8521-447a-a678-a7d90ada07ea",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\TestCase_SAP_ComebackToHomepage.xaml"
       }
     ],
     "saveToCloud": false

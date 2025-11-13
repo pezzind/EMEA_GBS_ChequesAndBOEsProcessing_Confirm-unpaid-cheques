@@ -127,7 +127,7 @@
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Capture a screenshot, log its name and location and save it with the PNG extension.&#xA;If no specific filepath is passed as argument, it saves the image in the folder specified by in_Folder." DisplayName="Take and Save Screenshot" sap:VirtualizedContainerService.HintSize="1214,1637" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Capture a screenshot, log its name and location and save it with the PNG extension.&#xA;If no specific filepath is passed as argument, it saves the image in the folder specified by in_Folder." DisplayName="Take and Save Screenshot" sap:VirtualizedContainerService.HintSize="1295,1525" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ui:Image" Name="Screenshot" />
       <Variable x:TypeArguments="si:FileInfo" Name="ScreenshotFileInfo" />
@@ -205,7 +205,6 @@
     </If>
     <ui:SaveImage DisplayName="Save screenshot" FileName="[io_FilePath]" sap:VirtualizedContainerService.HintSize="468,165" sap2010:WorkflowViewState.IdRef="SaveImage_5" Image="[Screenshot]" />
     <ucas:UploadStorageFile Path="{x:Null}" TimeoutMS="{x:Null}" Destination="[path.GetFileName(io_FilePath)]" DisplayName="Upload exception screenshots to storage bucket" FileResource="[LocalResource.FromPath(io_FilePath)]" FolderPath="UiPath PS/Finance" sap:VirtualizedContainerService.HintSize="468,271" sap2010:WorkflowViewState.IdRef="UploadStorageFile_3" StorageBucketName="[in_storageBucketName]" />
-    <ui:DeleteFileX DisplayName="Delete File - screenshot" sap:VirtualizedContainerService.HintSize="468,112" sap2010:WorkflowViewState.IdRef="DeleteFileX_1" Path="[io_FilePath]" />
     <ui:LogMessage DisplayName="Log message (Take screenshot)" sap:VirtualizedContainerService.HintSize="468,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Screenshot saved at: &quot;+io_FilePath]" />
   </Sequence>
 </Activity>

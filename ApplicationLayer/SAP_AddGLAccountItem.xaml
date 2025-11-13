@@ -5,6 +5,8 @@
     <x:Property Name="in_documentType" Type="InArgument(x:String)" />
     <x:Property Name="in_sapCustomerCode" Type="InArgument(x:String)" />
     <x:Property Name="in_valueDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_legacyCode" Type="InArgument(x:String)" />
+    <x:Property Name="in_documentNumber" Type="InArgument(x:String)" />
   </x:Members>
   <this:SAP_AddGLAccountItem.in_amount>
     <InArgument x:TypeArguments="x:String" />
@@ -121,9 +123,11 @@
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_AddGLAccountItem" sap:VirtualizedContainerService.HintSize="1100,1608" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_AddGLAccountItem" sap:VirtualizedContainerService.HintSize="1295,1608" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -149,7 +153,7 @@
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - amount" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="561b799c-e210-4d87-8e6f-d3c407146f77" Text="[in_amount]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - amount" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="561b799c-e210-4d87-8e6f-d3c407146f77" Text="[cdbl(in_amount).ToString(&quot;F3&quot;).Replace(&quot;.&quot;,&quot;,&quot;)]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="cACckR0uTU6wjWHxedf0hw" DesignTimeRectangle="144, 247, 118, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Amount in document currency' type='GuiTextField' /&gt;" Guid="4065e50a-646c-4ca5-98c9-78a31eed0443" InformativeScreenshot="6757f9663fc05ffc4c8bcf5c894e1420.png" Reference="jYEKNk2o1EaYSuX61S2i1g/Df7Gr_OmbU6qrpt2OP5Kag" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
@@ -164,7 +168,7 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Text " EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="561b799c-e210-4d87-8e6f-d3c407146f77" Text="[&quot;000&quot; + in_sapCustomerCode +&quot; &quot; + in_documentType]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - Text " EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,286" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="561b799c-e210-4d87-8e6f-d3c407146f77" Text="[If(in_sapCustomerCode.StartsWith(&quot;000&quot;), in_sapCustomerCode, &quot;000&quot; + in_sapCustomerCode) &amp; If(String.IsNullOrEmpty(in_legacyCode), &quot;&quot;, &quot;-&quot; + in_legacyCode) &amp; &quot; &quot; &amp;  If(in_documentType.ToLower.Trim = &quot;cheque&quot;, &quot;UNPAID CHEQUE&quot;, If(in_documentType.ToLower.Trim = &quot;billofexchange&quot;, &quot;UNPAID BOE&quot;, &quot;&quot;)) &amp; &quot; &quot; &amp; if(in_documentType.ToLower.trim = &quot;billofexchange&quot; andalso in_documentNumber.startswith(&quot;01&quot;), in_documentNumber.Substring(2), in_documentNumber)]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="gpn3W35MyUiLaWssZR5y-w" DesignTimeRectangle="144, 423, 356, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap tooltip='Item Text' type='GuiCTextField' /&gt;" Guid="a775b7a4-dfa3-479a-9446-924ca4dddba0" InformativeScreenshot="9f04b7b5fa7a33833d44225056d72d53.png" Reference="jYEKNk2o1EaYSuX61S2i1g/6ObqMcmZs0W7IE-MtLG82g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Unpaid Cheques: Add G/L account item' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>

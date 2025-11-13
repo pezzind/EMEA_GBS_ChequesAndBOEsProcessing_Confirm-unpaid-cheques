@@ -105,15 +105,17 @@
       <AssemblyReference>System.Collections</AssemblyReference>
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
       <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_ExtractSAPDocumentNumber" sap:VirtualizedContainerService.HintSize="1100,826" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_ExtractSAPDocumentNumber" sap:VirtualizedContainerService.HintSize="1295,1003" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Step in PDD: 4.8" DisplayName="SAP_ExtractSAPDocumentNumber" sap:VirtualizedContainerService.HintSize="536,803" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap2010:Annotation.AnnotationText="Step in PDD: 4.8" DisplayName="SAP_ExtractSAPDocumentNumber" sap:VirtualizedContainerService.HintSize="536,980" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -121,13 +123,13 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="502,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_ExtractSAPDocumentNumber&quot;]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - SAP Post Documnet: Header Data" sap:VirtualizedContainerService.HintSize="502,516" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="4ec211f4-5629-40d4-8889-6a4f9ead7ebd" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - SAP Post Documnet: Header Data" sap:VirtualizedContainerService.HintSize="502,693" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="4ec211f4-5629-40d4-8889-6a4f9ead7ebd" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,356" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,533" sap2010:WorkflowViewState.IdRef="Sequence_3">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -138,7 +140,7 @@
                   <uix:TargetAnchorable ContentHash="tbofZLrjxU6BxsDBQal4rQ" DesignTimeRectangle="22, 1019, 1892, 29" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;sap id='sbar' /&gt;" Guid="9d9b8c89-7599-4e20-ae60-28364f6849ef" InformativeScreenshot="e1588014e85153480e21433e92450838.png" Reference="jYEKNk2o1EaYSuX61S2i1g/N651rtLLYU6jbfhAWHYdlw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Post Document: Header Data' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NGetText.Target>
               </uix:NGetText>
-              <Assign DisplayName="Assign - sap doc number" sap:VirtualizedContainerService.HintSize="434,105" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign DisplayName="Assign - sap doc number" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_1">
                 <Assign.To>
                   <OutArgument x:TypeArguments="x:String">[out_sapDocNumber]</OutArgument>
                 </Assign.To>
@@ -146,6 +148,7 @@
                   <InArgument x:TypeArguments="x:String">[system.Text.RegularExpressions.Regex.Match(out_sapDocNumber, "Document (\d+)").Groups(1).Value]</InArgument>
                 </Assign.Value>
               </Assign>
+              <ui:LogMessage DisplayName="Log Message - sapDocNumber" sap:VirtualizedContainerService.HintSize="434,168" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;The SAP Document Number extracted: &quot;+out_sapDocNumber]" />
             </Sequence>
           </ActivityAction>
         </uix:NApplicationCard.Body>

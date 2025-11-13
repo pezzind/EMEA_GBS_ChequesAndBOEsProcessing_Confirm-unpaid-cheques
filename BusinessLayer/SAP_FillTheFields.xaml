@@ -47,6 +47,7 @@
       <x:String>System.Xml.Serialization</x:String>
       <x:String>ConfirmUnpaidCheques</x:String>
       <x:String>UiPath.DataService.Definition</x:String>
+      <x:String>System.Numerics</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -101,9 +102,11 @@
       <AssemblyReference>DataService.ConfirmUnpaidCheques</AssemblyReference>
       <AssemblyReference>netstandard</AssemblyReference>
       <AssemblyReference>UiPath.DataService.Definition</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_FillTheFields" sap:VirtualizedContainerService.HintSize="1295,1249" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_FillTheFields" sap:VirtualizedContainerService.HintSize="1287,1249" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="glAccount" />
       <Variable x:TypeArguments="x:String" Name="sapDocNumber" />
@@ -117,14 +120,15 @@
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddHeaderData - Invoke Workflow File (ApplicationLayer\SAP_AddHeaderData.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddHeaderData.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <InOutArgument x:TypeArguments="ui:Window" x:Key="io_windowSession">[io_sapWindow]</InOutArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">[in_document.DocumentDate.ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentDate">[If(in_document.DocumentDate.HasValue AndAlso in_document.DocumentDate.Value.Month = DateTime.Now.Month AndAlso in_document.DocumentDate.Value.Year = DateTime.Now.Year, in_document.DocumentDate.Value.ToString("dd.MM.yyyy"), DateTime.Today.ToString("dd.MM.yyyy"))]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_dcoumentType">[in_document.DocumentType.ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_companyCode">[in_document.CompanyCode]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_currencyKey">[in_Config("SAP_CurrencyFB01").ToString]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">[in_TransactionItem.SpecificContent("presentationDate").ToString.Replace("/"c, "."c)]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_postingDate">[If(in_document.DocumentDate.HasValue AndAlso in_document.DocumentDate.Value.Month = DateTime.Now.Month AndAlso in_document.DocumentDate.Value.Year = DateTime.Now.Year, in_document.DocumentDate.Value.ToString("dd.MM.yyyy"), DateTime.Today.ToString("dd.MM.yyyy"))]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_postingKey">[in_Config("SAP_PstKyHeaderDataFB01").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_account">[in_document.SAPCustomerCode]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_type">[in_Config("SAP_TypeFB01").ToString]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentNumber">[in_document.DocumentNumber]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ExtractBankIdDetails - Invoke Workflow File (ServiceLayer\ExtractBankIdDetails.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="ServiceLayer\ExtractBankIdDetails.xaml">
@@ -143,6 +147,8 @@
         <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_document.DocumentType.ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_pstKey">[in_Config("SAP_PstKyCustomerItemFB01").ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_glAccount">[glAccount]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_legacyCode">[in_document.LegacyCode]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentNumber">[in_document.DocumentNumber]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_AddGLAccountItem - Invoke Workflow File (ApplicationLayer\SAP_AddGLAccountItem.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_AddGLAccountItem.xaml">
@@ -151,7 +157,9 @@
         <InArgument x:TypeArguments="x:String" x:Key="in_amount">[in_amount]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_documentType">[in_document.DocumentType.ToString]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_sapCustomerCode">[in_document.SAPCustomerCode]</InArgument>
-        <InArgument x:TypeArguments="x:String" x:Key="in_valueDate">[in_TransactionItem.SpecificContent("presentationDate").ToString.Replace("/"c, "."c)]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_valueDate">[If(in_document.DocumentDate.HasValue AndAlso in_document.DocumentDate.Value.Month = DateTime.Now.Month AndAlso in_document.DocumentDate.Value.Year = DateTime.Now.Year, in_document.DocumentDate.Value.ToString("dd.MM.yyyy"), DateTime.Today.ToString("dd.MM.yyyy"))]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_legacyCode">[in_document.LegacyCode]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_documentNumber">[in_document.DocumentNumber]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SAP_ExtractSAPDocumentNumber - Invoke Workflow File (ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="ApplicationLayer\SAP_ExtractSAPDocumentNumber.xaml">

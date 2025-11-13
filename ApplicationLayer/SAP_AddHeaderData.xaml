@@ -9,6 +9,7 @@
     <x:Property Name="in_postingKey" Type="InArgument(x:String)" />
     <x:Property Name="in_account" Type="InArgument(x:String)" />
     <x:Property Name="in_type" Type="InArgument(x:String)" />
+    <x:Property Name="in_documentNumber" Type="InArgument(x:String)" />
   </x:Members>
   <this:SAP_AddCustomerDetails.in_documentDate>
     <InArgument x:TypeArguments="x:String" />
@@ -137,9 +138,11 @@
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="1100,3561" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="1287,3175" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="documentHeader" />
     </Sequence.Variables>
@@ -148,7 +151,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Steps in PDD: 4.2-4.3" DisplayName="SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="604,3538" sap2010:WorkflowViewState.IdRef="Sequence_7">
+    <Sequence sap2010:Annotation.AnnotationText="Steps in PDD: 4.2-4.3" DisplayName="SAP_AddHeaderData" sap:VirtualizedContainerService.HintSize="604,3152" sap2010:WorkflowViewState.IdRef="Sequence_7">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -156,13 +159,13 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message - Start" sap:VirtualizedContainerService.HintSize="570,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Start SAP_AddHeaderData&quot;]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - SAP Post Document: Header Data page" sap:VirtualizedContainerService.HintSize="570,3251" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="8acf44a6-d3d0-4323-97e0-9371db22ac38" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application/Browser - SAP Post Document: Header Data page" sap:VirtualizedContainerService.HintSize="570,2865" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[io_windowSession]" OpenMode="Never" OutUiElement="[io_windowSession]" ScopeGuid="8acf44a6-d3d0-4323-97e0-9371db22ac38" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="536,3091" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="536,2705" sap2010:WorkflowViewState.IdRef="Sequence_2">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -243,43 +246,15 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <If Condition="[in_dcoumentType.ToLower =&quot;cheque&quot;]" DisplayName="If document type is cheque" sap:VirtualizedContainerService.HintSize="502,500" sap2010:WorkflowViewState.IdRef="If_1">
-                <If.Then>
-                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,165" sap2010:WorkflowViewState.IdRef="Sequence_3">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign DisplayName="Assign - cheque" sap:VirtualizedContainerService.HintSize="434,105" sap2010:WorkflowViewState.IdRef="Assign_2">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:String">[documentHeader]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:String" xml:space="preserve">UNPAID CHEQUE </InArgument>
-                      </Assign.Value>
-                    </Assign>
-                  </Sequence>
-                </If.Then>
-                <If.Else>
-                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,165" sap2010:WorkflowViewState.IdRef="Sequence_4">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign DisplayName="Assign - BOE" sap:VirtualizedContainerService.HintSize="434,105" sap2010:WorkflowViewState.IdRef="Assign_4">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:String">[documentHeader]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:String">UNPAID BOE</InArgument>
-                      </Assign.Value>
-                    </Assign>
-                  </Sequence>
-                </If.Else>
-              </If>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - document reference" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="502,286" sap2010:WorkflowViewState.IdRef="NTypeInto_10" ScopeIdentifier="8acf44a6-d3d0-4323-97e0-9371db22ac38" Text="[documentHeader + &quot; 123&quot;]" Version="V4">
+              <Assign DisplayName="Assign - document Header" sap:VirtualizedContainerService.HintSize="502,114" sap2010:WorkflowViewState.IdRef="Assign_2">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[documentHeader]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">UNPAID</InArgument>
+                </Assign.Value>
+              </Assign>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - document reference" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="502,286" sap2010:WorkflowViewState.IdRef="NTypeInto_10" ScopeIdentifier="8acf44a6-d3d0-4323-97e0-9371db22ac38" Text="[documentHeader]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="f5h1YvTZNU2YWrb0xASkCA" DesignTimeRectangle="137, 225, 118, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/txtBKPF-XBLNR' tooltip='Reference Document Number' /&gt;" Guid="5361a38d-bfc2-495f-abb7-a4804abe8327" InformativeScreenshot="e019d3bbfd1ec4d18e9dc9f710b93005.png" Reference="jYEKNk2o1EaYSuX61S2i1g/CzQ4ubSQNUCRR1N3qSg7GA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Post Document: Header Data' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>
@@ -294,7 +269,7 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - document header text" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="502,286" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="8acf44a6-d3d0-4323-97e0-9371db22ac38" Text="[documentHeader+&quot; 123&quot;]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - document header text" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="502,286" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="8acf44a6-d3d0-4323-97e0-9371db22ac38" Text="[documentHeader]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable DesignTimeRectangle="137, 247, 181, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/txtBKPF-BKTXT' tooltip='Document Header Text' /&gt;" Guid="f2c811e7-10ea-44f8-ad6e-f88fdf16bdad" InformativeScreenshot="4d00b6f7db8a6715c415f9114d59f8d6.png" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Post Document: Header Data' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                 </uix:NTypeInto.Target>

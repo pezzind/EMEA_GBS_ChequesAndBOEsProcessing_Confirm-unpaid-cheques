@@ -142,7 +142,7 @@
         <ActivityFunc x:TypeArguments="x:Boolean" />
       </ui:RetryScope.Condition>
     </ui:RetryScope>
-    <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[out_dtMappingFile]" DisplayName="Read Range Workbook - mappingFile" sap:VirtualizedContainerService.HintSize="416,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="[in_sheetName]" WorkbookPath="[path.Combine(in_pathLocation, in_pathFile)]" />
+    <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[out_dtMappingFile]" DisplayName="Read Range Workbook - mappingFile" sap:VirtualizedContainerService.HintSize="416,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Sheet1" WorkbookPath="[path.Combine(in_pathLocation, in_pathFile)]" />
     <ui:DeleteFileX DisplayName="Delete File  - mapping file from Temp folder" sap:VirtualizedContainerService.HintSize="416,103" sap2010:WorkflowViewState.IdRef="DeleteFileX_1" Path="[path.Combine(in_pathLocation, in_pathFile)]" />
   </Sequence>
 </Activity>
