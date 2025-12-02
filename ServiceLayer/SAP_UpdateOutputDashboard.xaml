@@ -92,9 +92,11 @@
       <AssemblyReference>DataService.ConfirmUnpaidCheques</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_UpdateOutputDashboard" sap:VirtualizedContainerService.HintSize="1295,780" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_UpdateOutputDashboard" sap:VirtualizedContainerService.HintSize="1312,786.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -134,7 +136,7 @@
           </scg:List>
         </uda:QueryEntityRecords.FilterValues>
       </uda:QueryEntityRecords>
-      <uda:UpdateEntityRecord x:TypeArguments="c:Document" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Update Staus and UnpaidSAPDocNum columns" EntityId="6c3f93f3-ef4c-f011-8f7d-000d3adf154e" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="416,298" sap2010:WorkflowViewState.IdRef="UpdateEntityRecord`1_1" InputEntityInFieldView="[new ConfirmUnpaidCheques.Document() With {  .Status = ConfirmUnpaidCheques.Status.Reversedduetounpaid,  .UnpaidSAPDocNumber = in_DocumentNumber, .Id = outputRecords(0).id }]" RecordId="[outputRecords(0).id]" TimeoutInMs="30000">
+      <uda:UpdateEntityRecord x:TypeArguments="c:Document" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Update Staus and UnpaidSAPDocNum columns" EntityId="6c3f93f3-ef4c-f011-8f7d-000d3adf154e" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="416,298" sap2010:WorkflowViewState.IdRef="UpdateEntityRecord`1_1" InputEntityInFieldView="[new ConfirmUnpaidCheques.Document() With {  .Status = ConfirmUnpaidCheques.Status.Reversedduetounpaid,  .UnpaidSAPDocNumber = in_sapDocumentNumber, .Id = outputRecords(0).id }]" RecordId="[outputRecords(0).id]" TimeoutInMs="30000">
         <uda:UpdateEntityRecord.State>
           <udam:RecordState RequiredFieldCount="3">
             <udam:RecordState.SelectedFields>
@@ -146,7 +148,7 @@
                 </udam:DynamicEntityField>
                 <udam:DynamicEntityField Id="833f93f3-ef4c-f011-8f7d-000d3adf154e" Name="UnpaidSAPDocNumber">
                   <udam:DynamicEntityField.ArgumentValue>
-                    <InArgument x:TypeArguments="x:String">[in_sapDocNumber]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_sapDocumentNumber]</InArgument>
                   </udam:DynamicEntityField.ArgumentValue>
                 </udam:DynamicEntityField>
               </scg:List>
